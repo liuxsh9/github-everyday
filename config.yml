@@ -1,0 +1,244 @@
+# GitHub Everyday 配置文件
+# 随时可以直接在 GitHub 网页上编辑此文件，保存后会自动重新构建并发布门户。
+
+site:
+  title: "GitHub Everyday"
+  subtitle: "每天 10 分钟 · 热点趋势 · 社区排雷 · AI 时代经典仓"
+  timezone: "Asia/Shanghai"
+  archive_days: 14
+
+# 1. 趋势榜（免爬虫，直接消费现成静态 RSS）
+# 兼顾“1天爆火（日榜）”和“持续爬坡（周榜）”
+trending_feeds:
+  - id: "daily-all"
+    label: "全语言 · 日榜"
+    badge: "1天爆火"
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+    limit: 20
+  - id: "weekly-all"
+    label: "全语言 · 周榜"
+    badge: "持续爬坡"
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/weekly/all.xml"
+    limit: 20
+  - id: "weekly-python"
+    label: "Python · 周榜"
+    badge: "AI / 后端"
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/weekly/python.xml"
+    limit: 15
+  - id: "weekly-go"
+    label: "Go · 周榜"
+    badge: "基建 / 网关"
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/weekly/go.xml"
+    limit: 15
+  - id: "weekly-rust"
+    label: "Rust · 周榜"
+    badge: "系统 / 工具"
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/weekly/rust.xml"
+    limit: 15
+  - id: "weekly-ts"
+    label: "TypeScript · 周榜"
+    badge: "Agent / 全栈"
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/weekly/typescript.xml"
+    limit: 15
+
+# 2. 社区排雷源（自带热度门槛，帮你避开“当螃蟹”）
+community_feeds:
+  - id: "hn-github"
+    type: "hn_algolia"
+    label: "HN 高赞 GitHub (100+)"
+    description: "经过 Hacker News 社区实战讨论与排雷的热门 GitHub 仓库"
+    url: "https://hn.algolia.com/api/v1/search_by_date?tags=story&restrictSearchableAttributes=url&query=github.com&numericFilters=points>100&hitsPerPage=15"
+    limit: 15
+  - id: "show-hn"
+    type: "hn_algolia"
+    label: "Show HN 精选 (50+)"
+    description: "新项目孵化地，评论区常有同类竞品对比"
+    url: "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points>50&hitsPerPage=15"
+    limit: 15
+  - id: "lobsters"
+    label: "Lobste.rs 工程热议"
+    description: "偏硬核软件工程与基础设施的高信噪比社区"
+    url: "https://lobste.rs/rss"
+    limit: 15
+
+# 3. GitHub 官方 Search API 专题雷达（使用 Actions 内置免费 GITHUB_TOKEN）
+# 注意：GitHub Search API 单条查询最多支持 5 个布尔运算符（AND/OR/NOT）
+# 支持模板变量：{days_ago:N} 会自动替换为 N 天前的 YYYY-MM-DD
+radar_queries:
+  - id: "hot-new-ai"
+    label: "近期爆火 · AI Agent & Coding 工具"
+    description: "近 30 天新建且已获得 300+ Star，兼具新鲜度与初步验证"
+    query: "(agent OR coding OR mcp OR sandbox OR llm) created:>{days_ago:30} stars:>=300"
+    sort: "stars"
+    limit: 12
+  - id: "sandbox-infra"
+    label: "沙箱与隔离执行（蒸馏 / Agent 环境）"
+    description: "适合代码执行、教师模型蒸馏与安全隔离的活跃仓库"
+    query: "sandbox in:name,description agent pushed:>{days_ago:60} stars:>=200"
+    sort: "stars"
+    limit: 12
+  - id: "api-gateway"
+    label: "AI API 网关、路由与计费管理"
+    description: "统一多模型接口、熔断降级、限流与额度管理的活跃仓库"
+    query: "llm gateway in:name,description pushed:>{days_ago:60} stars:>=300"
+    sort: "stars"
+    limit: 12
+  - id: "rising-engineering"
+    label: "稳步爬坡 · 近期高星工程项目"
+    description: "近 90 天新建且突破 1000+ Star 的工程项目，过滤一次性玩具"
+    query: "created:>{days_ago:90} stars:>=1000 NOT awesome in:name"
+    sort: "stars"
+    limit: 12
+
+# 4. 核心关注仓 Release 雷达（追踪大版本迭代，灵感来源）
+watch_releases:
+  - repo: "e2b-dev/e2b"
+    category: "沙箱与执行"
+  - repo: "daytonaio/daytona"
+    category: "沙箱与执行"
+  - repo: "firecracker-microvm/firecracker"
+    category: "沙箱与执行"
+  - repo: "google/gvisor"
+    category: "沙箱与执行"
+  - repo: "containers/bubblewrap"
+    category: "沙箱与执行"
+  - repo: "BerriAI/litellm"
+    category: "API 管理"
+  - repo: "QuantumNous/new-api"
+    category: "API 管理"
+  - repo: "caddyserver/caddy"
+    category: "API 管理"
+  - repo: "envoyproxy/envoy"
+    category: "API 管理"
+  - repo: "langfuse/langfuse"
+    category: "评测与观测"
+  - repo: "temporalio/temporal"
+    category: "编排与存储"
+  - repo: "duckdb/duckdb"
+    category: "编排与存储"
+  - repo: "BurntSushi/ripgrep"
+    category: "代码工具"
+  - repo: "tree-sitter/tree-sitter"
+    category: "代码工具"
+  - repo: "ast-grep/ast-grep"
+    category: "代码工具"
+  - repo: "astral-sh/uv"
+    category: "代码工具"
+
+# 5. 周刊与独立博客兜底（防遗漏）
+weekly_digests:
+  - id: "hellogithub"
+    label: "HelloGitHub"
+    url: "https://hellogithub.com/rss"
+    limit: 10
+  - id: "ruanyifeng"
+    label: "阮一峰科技爱好者周刊"
+    url: "https://www.ruanyifeng.com/blog/atom.xml"
+    limit: 8
+  - id: "simonwillison"
+    label: "Simon Willison (AI 工具与工程)"
+    url: "https://simonwillison.net/atom/everything/"
+    limit: 10
+
+# 6. AI Coding Agent 时代经典仓精读地图
+# 每天会在首页自动轮播推荐其中 1 个，配好 DeepWiki 直达链接
+classic_map:
+  - group: "代码感知、检索与编辑（Agent 的眼睛与手）"
+    items:
+      - repo: "BurntSushi/ripgrep"
+        why: "几乎所有 Coding Agent 默认的代码搜索底座，理解高性能文本检索与目录遍历的巅峰工程。"
+        focus: "SIMD/DFA 正则加速、并行文件遍历与 .gitignore 规则引擎。"
+      - repo: "tree-sitter/tree-sitter"
+        why: "跨语言增量语法树解析工业标准，做代码分块、符号提取和结构化上下文离不开它。"
+        focus: "增量解析算法、容错语法树（代码写一半也能解析）与 Query 语言。"
+      - repo: "ast-grep/ast-grep"
+        why: "基于 AST 的结构化代码搜索与批量重写，比正则安全得多的代码修改范式。"
+        focus: "模式匹配规则如何映射到 Tree-sitter 节点与重写引擎。"
+      - repo: "sharkdp/fd"
+        why: "现代快速文件发现工具，学习开发者 CLI 的 ergonomics 与高并发目录扫描。"
+        focus: "并发 walker、过滤条件组合与终端交互体验设计。"
+      - repo: "junegunn/fzf"
+        why: "Unix 管道与模糊匹配交互的典范，做 CLI/TUI 工具时的灵感宝库。"
+        focus: "Smith-Waterman 变体模糊打分算法与低延迟异步流渲染。"
+
+  - group: "沙箱、微虚拟机与隔离（Agent 执行 / 蒸馏底座）"
+    items:
+      - repo: "firecracker-microvm/firecracker"
+        why: "AWS 开源 MicroVM，毫秒级冷启动 + 强虚拟化隔离，是构建安全沙箱池的黄金参考。"
+        focus: "极简设备模型（VirtIO）、快照恢复（Snapshot/Restore）与内存开销控制。"
+      - repo: "containers/bubblewrap"
+        why: "无特权轻量级 Linux Namespace 沙箱，本地高频跑命令或 Agent 沙箱必读。"
+        focus: "User/Mount/PID Namespace 组合、最小权限挂载与无守护进程设计。"
+      - repo: "google/gvisor"
+        why: "用户态内核拦截系统调用，在容器易用性与内核攻击面隔离之间找到极佳平衡。"
+        focus: "Sentry 用户态内核如何接管 Linux syscall 及对 IO 性能的取舍。"
+      - repo: "google/nsjail"
+        why: "轻量单进程隔离工具（cgroup + seccomp + namespace），适合高并发单任务评测/蒸馏沙箱。"
+        focus: "精细化资源限额、seccomp 规则与进程生命周期回收。"
+      - repo: "e2b-dev/e2b"
+        why: "AI Agent 云端代码执行沙箱的代表性实现，理解沙箱编排与 SDK 抽象的优秀样板。"
+        focus: "沙箱模板构建、生命周期管理、文件系统与命令执行协议。"
+      - repo: "daytonaio/daytona"
+        why: "面向 AI 代码执行的安全弹性工作区平台，观察多租户开发环境调度思路。"
+        focus: "极速创建/休眠工作区与 API 抽象设计。"
+
+  - group: "API 网关、路由与代理（模型管理与调度）"
+    items:
+      - repo: "BerriAI/litellm"
+        why: "多模型统一 API 网关与代理，做模型路由、Fallback、限流与成本追踪的实战参考。"
+        focus: "统一协议适配层、多 Key 负载均衡、预算控制与流式响应透传。"
+      - repo: "QuantumNous/new-api"
+        why: "主流开源大模型 API 分发与聚合管理系统，贴近真实生产环境的渠道管理需求。"
+        focus: "多渠道权重调度、Token 计费模型、令牌权限与高并发转发。"
+      - repo: "caddyserver/caddy"
+        why: "现代 Go 反向代理与 Web 服务器，模块化和零心智负担配置设计的教科书。"
+        focus: "插件注册机制、热重载配置、中间件链与自动 TLS 治理。"
+      - repo: "envoyproxy/envoy"
+        why: "云原生 L7 代理范式，理解工业级熔断、重试、背压与可观测性的最佳去处。"
+        focus: "Filter 过滤器架构、xDS 动态配置与连接池/限流实现。"
+      - repo: "traefik/traefik"
+        why: "面向动态基础设施的边缘路由器，适合学习路由规则引擎与动态服务发现。"
+        focus: "Provider 抽象、动态路由树与中间件编排。"
+
+  - group: "状态存储、队列与长程编排（Durable Execution）"
+    items:
+      - repo: "temporalio/temporal"
+        why: "持久化工作流引擎，长耗时 Agent 任务和大规模蒸馏流水线做断点续传的终极范式。"
+        focus: "Event Sourcing 状态回放、Activity 重试与确定性工作流思想。"
+      - repo: "duckdb/duckdb"
+        why: "嵌入式列式分析数据库，单机秒级分析百万条 Agent 轨迹与评测 Parquet 日志。"
+        focus: "向量化执行引擎、零拷贝读取 Parquet/S3 与嵌入式集成设计。"
+      - repo: "nats-io/nats-server"
+        why: "极简高性能分布式消息系统，搭建多 Agent / 沙箱 Worker 调度总线的轻量利器。"
+        focus: "Subject 路由协议、JetStream 持久化流与极低运维复杂度。"
+      - repo: "etcd-io/etcd"
+        why: "分布式键值存储与配置协调经典，理解集群选主、租约与 Watch 机制。"
+        focus: "Raft 状态机、MVCC 版本控制与 Lease 租约保活。"
+      - repo: "sqlite/sqlite"
+        why: "单文件数据库巅峰，适合给本地 Agent 做状态记忆、元数据索引（重点读其设计文档）。"
+        focus: "WAL 并发模型、B-Tree 存储布局与极致的测试工程哲学。"
+
+  - group: "可观测性、评测与工程效率底座"
+    items:
+      - repo: "langfuse/langfuse"
+        why: "开源 LLM 可观测性与评测平台，看清 Trace、Dataset、Evaluation 如何闭环。"
+        focus: "异步 Trace 采集管线、嵌套 Span 数据模型与评测集管理。"
+      - repo: "open-telemetry/opentelemetry-collector"
+        why: "可观测性采集管道标准，学习 Receiver -> Processor -> Exporter 可插拔管线架构。"
+        focus: "批处理、背压控制、内存限制器与扩展接口设计。"
+      - repo: "astral-sh/uv"
+        why: "用 Rust 重塑 Python 生态的标杆，学习现代工具链的性能优化与缓存设计。"
+        focus: "PubGrub 依赖解析、全局硬链接缓存与并行下载解压管线。"
+      - repo: "tmux/tmux"
+        why: "终端复用器，理解 Agent 操控交互式 PTY 会话、窗口状态与输出捕获的底层机制。"
+        focus: "Client/Server 架构、PTY 管理与终端状态机。"
+      - repo: "jqlang/jq"
+        why: "结构化 JSON 流式查询与转换工具，设计轻量 DSL 和数据过滤管线的绝佳参考。"
+        focus: "字节码虚拟机执行模型与流式过滤器组合语法。"
+
+# 首页“经典仓精读”自带的 4 个思考问题（用来激发灵感）
+study_prompts:
+  - "它最核心的 2~3 个抽象（数据结构 / 接口边界）是什么？"
+  - "一条典型主链路（从请求进入到结果返回）经过哪些核心模块？"
+  - "它在性能、安全、隔离级别或易用性上做了什么关键取舍？"
+  - "如果只保留 20% 的核心思想写一个极简版，我该借鉴哪部分？"
