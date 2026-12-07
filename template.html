@@ -6,602 +6,1024 @@
   <title>__PAGE_TITLE__</title>
   <style>
     :root {
-      --bg: #0d1117;
-      --bg-elevated: #161b22;
-      --bg-subtle: #1c2128;
-      --border: #2b313a;
-      --border-hover: #444c56;
-      --text: #e6edf3;
-      --text-muted: #8b949e;
-      --accent: #58a6ff;
-      --accent-soft: rgba(88, 166, 255, 0.14);
+      --bg: #0b0d11;
+      --surface: #12161d;
+      --surface-hover: #171c25;
+      --surface-subtle: #161b23;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.15);
+      --text: #eef1f6;
+      --text-secondary: #a1aab8;
+      --text-muted: #6c7687;
+      --accent: #6ea8fe;
+      --accent-hover: #8bb9fe;
+      --accent-soft: rgba(110, 168, 254, 0.12);
+      --gold: #e3b341;
+      --gold-soft: rgba(227, 179, 65, 0.14);
       --green: #3fb950;
-      --green-soft: rgba(63, 185, 80, 0.14);
-      --amber: #d29922;
-      --amber-soft: rgba(210, 153, 34, 0.14);
-      --purple: #a371f7;
-      --purple-soft: rgba(163, 113, 247, 0.14);
-      --danger: #f85149;
-      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
-      --radius: 10px;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --green-soft: rgba(63, 185, 80, 0.13);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 7px;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
     }
 
     [data-theme="light"] {
-      --bg: #f6f8fa;
-      --bg-elevated: #ffffff;
-      --bg-subtle: #f0f3f6;
-      --border: #d0d7de;
-      --border-hover: #afb8c1;
-      --text: #1f2328;
-      --text-muted: #59636e;
-      --accent: #0969da;
-      --accent-soft: rgba(9, 105, 218, 0.10);
-      --green: #1a7f37;
-      --green-soft: rgba(26, 127, 55, 0.10);
-      --amber: #9a6700;
-      --amber-soft: rgba(154, 103, 0, 0.12);
-      --purple: #8250df;
-      --purple-soft: rgba(130, 80, 223, 0.10);
-      --danger: #cf222e;
-      --shadow: 0 1px 3px rgba(31, 35, 40, 0.06);
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --surface-hover: #f5f5f4;
+      --surface-subtle: #f4f4f5;
+      --border: rgba(24, 24, 27, 0.09);
+      --border-strong: rgba(24, 24, 27, 0.18);
+      --text: #18181b;
+      --text-secondary: #52525b;
+      --text-muted: #8b8b96;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: rgba(37, 99, 235, 0.08);
+      --gold: #b45309;
+      --gold-soft: rgba(180, 83, 9, 0.10);
+      --green: #15803d;
+      --green-soft: rgba(21, 128, 61, 0.10);
+      --shadow-sm: 0 1px 3px rgba(24, 24, 27, 0.04);
     }
 
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
       font-family: var(--font-sans);
       font-size: 14px;
-      line-height: 1.55;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
 
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 0 20px 60px;
-    }
-
-    /* Header */
-    .topbar {
+    /* Single-row Sticky Header */
+    .header {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: color-mix(in srgb, var(--bg) 90%, transparent);
-      backdrop-filter: blur(10px);
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 84%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
 
-    .topbar-inner {
-      max-width: 1320px;
+    .header-inner {
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 12px 20px;
+      padding: 0 24px;
+      min-height: 58px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 16px;
     }
 
-    .brand {
+    .brand-group {
       display: flex;
       align-items: center;
-      gap: 10px;
-    }
-
-    .brand-icon {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent), var(--purple));
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-weight: 700;
-      font-family: var(--font-mono);
-      font-size: 14px;
+      gap: 12px;
       flex-shrink: 0;
     }
 
-    .brand-title {
-      font-size: 16px;
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
       font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    .brand-sub {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .controls {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .search-input, .date-select, .btn {
-      background: var(--bg-elevated);
+      font-size: 15px;
+      letter-spacing: -0.02em;
       color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 13px;
-      font-family: inherit;
-      outline: none;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      cursor: pointer;
     }
 
-    .search-input { width: 210px; }
-    .search-input:focus, .date-select:focus { border-color: var(--accent); }
-    .btn { cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
-    .btn:hover { border-color: var(--border-hover); background: var(--bg-subtle); }
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--text);
+      color: var(--bg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
 
-    /* Navigation Tabs */
-    .nav-bar {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 0 20px;
+    .date-select {
+      appearance: none;
+      background: var(--surface-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-family: var(--font-mono);
+      cursor: pointer;
+      outline: none;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .date-select:hover, .date-select:focus {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .nav-tabs {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      gap: 2px;
       overflow-x: auto;
+      scrollbar-width: none;
     }
+    .nav-tabs::-webkit-scrollbar { display: none; }
 
-    .tabs {
-      display: flex;
-      gap: 4px;
-    }
-
-    .tab-btn {
+    .nav-tab {
+      position: relative;
       background: transparent;
       border: none;
-      border-bottom: 2px solid transparent;
-      color: var(--text-muted);
-      padding: 10px 14px;
+      color: var(--text-secondary);
+      padding: 7px 12px;
+      border-radius: 8px;
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 500;
       cursor: pointer;
       white-space: nowrap;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-family: inherit;
+      transition: color 0.15s, background 0.15s;
     }
 
-    .tab-btn:hover { color: var(--text); }
-    .tab-btn.active {
+    .nav-tab:hover {
       color: var(--text);
-      border-bottom-color: var(--accent);
+      background: var(--surface-subtle);
     }
 
-    .count-pill {
-      font-size: 11px;
+    .nav-tab.active {
+      color: var(--text);
+      background: var(--surface-subtle);
       font-weight: 600;
-      padding: 1px 6px;
-      border-radius: 999px;
-      background: var(--bg-subtle);
-      color: var(--text-muted);
     }
 
-    .meta-stamp {
+    .tab-badge {
+      font-size: 11px;
+      font-family: var(--font-mono);
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      line-height: 1.5;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      color: var(--text-muted);
+      pointer-events: none;
+      display: inline-flex;
+    }
+
+    .search-input {
+      width: 170px;
+      background: var(--surface-subtle);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 10px 5px 30px;
+      font-size: 12.5px;
+      outline: none;
+      transition: width 0.2s ease, border-color 0.15s, background 0.15s;
+    }
+
+    .search-input::placeholder { color: var(--text-muted); }
+    .search-input:focus {
+      width: 220px;
+      border-color: var(--accent);
+      background: var(--surface);
+    }
+
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
+    }
+
+    .icon-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    /* Main Container */
+    .main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 24px 64px;
+    }
+
+    /* Spotlight Hero Card */
+    .spotlight {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .spotlight-grid {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .spotlight-eyebrow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
       font-size: 12px;
       color: var(--text-muted);
-      white-space: nowrap;
-      padding: 8px 0;
-    }
-
-    /* Main Content */
-    .section { margin-top: 20px; }
-
-    /* Spotlight Banner */
-    .spotlight {
-      background: linear-gradient(135deg, var(--accent-soft), var(--purple-soft));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 18px;
-      margin-bottom: 18px;
-    }
-
-    .spotlight-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
       margin-bottom: 8px;
     }
 
-    .spotlight-tag {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--purple);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      padding: 2px 8px;
-      border-radius: 999px;
+    .eyebrow-accent {
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .spotlight-title-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 8px;
     }
 
     .spotlight-repo {
       font-family: var(--font-mono);
-      font-size: 16px;
+      font-size: 19px;
       font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--text);
     }
 
+    .spotlight-repo:hover { color: var(--accent); }
+
     .spotlight-why {
-      margin: 6px 0;
+      margin: 0 0 8px;
+      font-size: 14px;
       color: var(--text);
-      font-size: 13.5px;
+      max-width: 70ch;
     }
 
     .spotlight-focus {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-    }
-
-    .prompts-details summary {
-      cursor: pointer;
-      font-size: 12.5px;
-      color: var(--accent);
-      user-select: none;
-    }
-
-    .prompts-list {
-      margin: 8px 0 0;
-      padding-left: 18px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-
-    /* Quick Links Bar */
-    .quick-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 18px;
-      padding: 10px 14px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      font-size: 12.5px;
-    }
-
-    .quick-label {
-      color: var(--text-muted);
-      font-weight: 600;
-      margin-right: 4px;
-    }
-
-    .quick-link {
-      padding: 3px 9px;
-      border-radius: 6px;
-      background: var(--bg-subtle);
-      color: var(--text);
-      border: 1px solid transparent;
-    }
-
-    .quick-link:hover {
-      border-color: var(--border-hover);
-      text-decoration: none;
-    }
-
-    /* Two-column dashboard grid */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 18px;
-      align-items: start;
-    }
-
-    .grid-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 12px;
-    }
-
-    @media (max-width: 960px) {
-      .grid-2 { grid-template-columns: 1fr; }
-      .search-input { width: 150px; }
-    }
-
-    /* Panels */
-    .panel {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .panel + .panel { margin-top: 16px; }
-
-    .panel-header {
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .panel-title {
-      font-size: 14.5px;
-      font-weight: 700;
+      font-size: 13px;
+      color: var(--text-secondary);
       margin: 0;
     }
 
-    .panel-desc {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin: 2px 0 0;
-    }
-
-    /* Pill Switcher */
-    .pills {
+    .spotlight-cta {
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--border);
-      background: var(--bg-subtle);
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      flex-shrink: 0;
+      min-width: 152px;
     }
 
-    .pill {
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #0b0d11;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    [data-theme="light"] .btn-primary { color: #ffffff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-row {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-ghost {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
       background: transparent;
       border: 1px solid var(--border);
-      color: var(--text-muted);
-      border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 12px;
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
       cursor: pointer;
-      font-family: inherit;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
     }
 
-    .pill:hover { color: var(--text); border-color: var(--border-hover); }
-    .pill.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: var(--accent);
+    .btn-ghost:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .prompts-box {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .prompts-box summary {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .prompts-box summary::-webkit-details-marker { display: none; }
+    .prompts-box summary:hover { color: var(--accent); }
+
+    .prompts-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      display: grid;
+      gap: 4px;
+    }
+
+    /* Editorial Two-Column Layout (Borderless sections, clean hairlines) */
+    .editorial-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Sleek Underline Sub-tabs */
+    .subtabs {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .subtabs::-webkit-scrollbar { display: none; }
+
+    .subtab {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      padding: 9px 2px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .subtab:hover { color: var(--text-secondary); }
+    .subtab.active {
+      color: var(--text);
+      border-bottom-color: var(--accent);
       font-weight: 600;
     }
 
-    /* Feed List Items */
-    .item-list { list-style: none; margin: 0; padding: 0; }
-    .item-row {
-      padding: 12px 16px;
+    /* Clean Feed Rows */
+    .feed-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .feed-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 10px;
+      margin: 0 -10px;
       border-bottom: 1px solid var(--border);
+      border-radius: 8px;
       transition: background 0.12s ease;
     }
-    .item-row:last-child { border-bottom: none; }
-    .item-row:hover { background: var(--bg-subtle); }
 
-    .item-top {
+    .feed-row:last-child { border-bottom: none; }
+    .feed-row:hover { background: var(--surface-hover); }
+
+    .rank-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      width: 22px;
+      padding-top: 2px;
+      flex-shrink: 0;
+      text-align: right;
+      opacity: 0.7;
+    }
+
+    .feed-body { flex: 1; min-width: 0; }
+
+    .feed-top {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
     }
 
-    .item-title {
-      font-weight: 600;
+    .repo-link {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      line-height: 1.45;
       color: var(--text);
       word-break: break-word;
     }
+    .repo-link .owner { color: var(--text-muted); font-weight: 400; }
+    .repo-link .name { font-weight: 600; color: var(--text); }
+    .repo-link:hover .name { color: var(--accent); }
 
-    .item-title.mono { font-family: var(--font-mono); font-size: 13.5px; }
+    .article-link {
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.48;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .article-link:hover { color: var(--accent); }
 
-    .item-summary {
-      margin: 4px 0 6px;
-      font-size: 12.5px;
-      color: var(--text-muted);
+    .feed-desc {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
 
-    .item-actions {
+    .feed-meta {
+      margin-top: 7px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      flex-wrap: wrap;
+      gap: 10px;
       font-size: 12px;
       color: var(--text-muted);
     }
 
-    .chip {
+    .meta-link {
+      color: var(--text-secondary);
+      transition: color 0.12s;
+    }
+    .meta-link:hover { color: var(--accent); }
+
+    .row-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .subtle-pill {
       display: inline-flex;
       align-items: center;
       gap: 3px;
-      padding: 1px 7px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      background: var(--bg-subtle);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-    }
-
-    .chip.star { color: var(--amber); background: var(--amber-soft); border-color: transparent; font-weight: 600; }
-    .chip.lang { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
-    .chip.rel { color: var(--green); background: var(--green-soft); border-color: transparent; font-family: var(--font-mono); font-weight: 600; }
-    .chip.cat { color: var(--purple); background: var(--purple-soft); border-color: transparent; }
-
-    .mini-btn {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      border-radius: 6px;
       padding: 2px 7px;
+      border-radius: 6px;
       font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      border: 1px solid transparent;
+      background: transparent;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 3px;
-      font-family: inherit;
-      text-decoration: none;
       white-space: nowrap;
+      transition: color 0.15s, background 0.15s, border-color 0.15s;
     }
 
-    .mini-btn:hover { color: var(--text); border-color: var(--border-hover); text-decoration: none; }
-    .mini-btn.wiki { color: var(--purple); border-color: color-mix(in srgb, var(--purple) 40%, var(--border)); }
-    .mini-btn.wiki:hover { background: var(--purple-soft); }
-    .mini-btn.saved { color: var(--amber); border-color: var(--amber); background: var(--amber-soft); }
-    .mini-btn.done { color: var(--green); border-color: var(--green); background: var(--green-soft); }
+    .subtle-pill:hover {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
 
-    /* Cards for Radar & Classics */
-    .card {
-      background: var(--bg-elevated);
+    .bookmark-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: color 0.15s, background 0.15s;
+    }
+
+    .bookmark-btn:hover {
+      color: var(--gold);
+      background: var(--gold-soft);
+    }
+
+    .bookmark-btn.saved {
+      color: var(--gold);
+    }
+
+    /* Quick Tools Box in Sidebar */
+    .tools-box {
+      margin-top: 28px;
+      padding: 16px 18px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
+      border-radius: var(--radius-md);
+    }
+
+    .tools-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 0 0 10px;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .tool-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      border-radius: 7px;
+      background: var(--surface-subtle);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      transition: color 0.15s, background 0.15s;
+    }
+
+    .tool-link:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+    }
+
+    /* Filter Bar for Topics & Classics */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .filter-pill.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Spacious 2-Column Card Grid */
+    .cards-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .group-block + .group-block { margin-top: 32px; }
+
+    .group-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .group-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    .group-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin: 2px 0 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 10px;
-      transition: border-color 0.15s ease;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease, transform 0.15s ease;
     }
 
-    .card:hover { border-color: var(--border-hover); }
-    .card.is-read { opacity: 0.72; }
-
-    .card-desc {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      margin: 4px 0 0;
+    .card:hover {
+      border-color: var(--border-strong);
     }
 
-    .card-focus {
-      font-size: 12px;
-      color: var(--text-muted);
-      padding: 6px 9px;
-      border-radius: 6px;
-      background: var(--bg-subtle);
-      margin-top: 6px;
+    .card.is-read {
+      opacity: 0.68;
     }
 
-    .group-heading {
+    .card-head {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin: 22px 0 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .group-heading h3 { margin: 0; font-size: 15px; }
-    .group-heading span { font-size: 12px; color: var(--text-muted); }
-
-    /* Progress bar for Classics */
-    .progress-box {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 12px 16px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
     }
 
-    .progress-track {
-      flex: 1;
-      min-width: 180px;
+    .star-stat {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .card-desc {
+      margin: 8px 0 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-focus {
+      margin-top: 10px;
+      padding-left: 10px;
+      border-left: 2px solid var(--border-strong);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .meta-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-dot {
+      width: 8px;
       height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    .read-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .read-toggle:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .read-toggle.done {
+      color: var(--green);
+      border-color: color-mix(in srgb, var(--green) 45%, transparent);
+      background: var(--green-soft);
+    }
+
+    /* Releases Timeline */
+    .release-row {
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr);
+      gap: 14px;
+      padding: 14px 10px;
+      margin: 0 -10px;
+      border-bottom: 1px solid var(--border);
+      border-radius: 8px;
+      transition: background 0.12s;
+    }
+
+    .release-row:last-child { border-bottom: none; }
+    .release-row:hover { background: var(--surface-hover); }
+
+    .rel-date {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 2px;
+    }
+
+    .rel-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    .rel-cat {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    /* Classics Progress */
+    .progress-inline {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .progress-bar {
+      width: 110px;
+      height: 6px;
       border-radius: 999px;
-      background: var(--bg-subtle);
+      background: var(--surface-subtle);
       overflow: hidden;
     }
 
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--green), var(--accent));
+      background: var(--green);
       border-radius: 999px;
       transition: width 0.25s ease;
     }
 
-    .empty-state {
-      padding: 28px 18px;
+    /* Saved View (Centered Reading Width) */
+    .saved-wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Empty & Warnings */
+    .empty {
+      padding: 40px 20px;
       text-align: center;
       color: var(--text-muted);
-      font-size: 13px;
+      font-size: 13.5px;
     }
 
-    .warn-banner {
-      margin-top: 14px;
-      padding: 8px 12px;
-      border-radius: 8px;
-      background: var(--amber-soft);
-      color: var(--amber);
+    .warn-note {
+      margin-bottom: 20px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 12.5px;
+    }
+
+    /* Minimal Footer */
+    .footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 24px 40px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
       font-size: 12px;
+      color: var(--text-muted);
     }
 
+    .footer a:hover { color: var(--accent); }
+
+    /* Toast */
     .toast {
       position: fixed;
-      right: 20px;
-      bottom: 20px;
-      background: var(--bg-elevated);
+      right: 24px;
+      bottom: 24px;
+      background: var(--surface);
       color: var(--text);
-      border: 1px solid var(--accent);
+      border: 1px solid var(--border-strong);
       border-radius: 8px;
       padding: 9px 14px;
       font-size: 13px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
       opacity: 0;
       pointer-events: none;
       transform: translateY(8px);
-      transition: opacity 0.2s ease, transform 0.2s ease;
-      z-index: 50;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      z-index: 60;
     }
 
     .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .header-inner {
+        flex-wrap: wrap;
+        padding: 10px 16px;
+        gap: 10px;
+      }
+      .nav-tabs {
+        order: 3;
+        width: 100%;
+        padding-top: 4px;
+        border-top: 1px solid var(--border);
+      }
+      .editorial-split {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .cards-2 {
+        grid-template-columns: 1fr;
+      }
+      .spotlight-grid {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .spotlight-cta {
+        flex-direction: row;
+        width: 100%;
+      }
+      .main { padding: 20px 16px 48px; }
+      .search-input { width: 130px; }
+      .search-input:focus { width: 165px; }
+    }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <div class="brand-icon">GE</div>
-        <div>
-          <div class="brand-title" id="site-title">GitHub Everyday</div>
-          <div class="brand-sub" id="site-subtitle"></div>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand" id="brand-home" title="回到今日雷达">
+          <span class="brand-mark">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <span id="site-title">GitHub Everyday</span>
         </div>
+        <select id="date-select" class="date-select" title="切换历史归档"></select>
       </div>
-      <div class="controls">
-        <input id="search-input" class="search-input" type="search" placeholder="筛选当前页面关键词..." />
-        <select id="date-select" class="date-select" title="切换历史归档日期"></select>
-        <button id="theme-toggle" class="btn" type="button" title="切换深浅色">切换主题</button>
+
+      <nav class="nav-tabs" id="main-tabs">
+        <button class="nav-tab active" data-tab="radar">今日雷达</button>
+        <button class="nav-tab" data-tab="topics">专题雷达</button>
+        <button class="nav-tab" data-tab="releases">动态与周刊</button>
+        <button class="nav-tab" data-tab="classics">经典仓</button>
+        <button class="nav-tab" data-tab="saved">收藏 <span class="tab-badge" id="saved-count">0</span></button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-wrap">
+          <span class="search-icon">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </span>
+          <input id="search-input" class="search-input" type="search" placeholder="筛选 (按 / 聚焦)" />
+        </div>
+        <button id="theme-toggle" class="icon-btn" type="button" title="切换深浅色主题"></button>
       </div>
     </div>
-    <nav class="nav-bar">
-      <div class="tabs" id="main-tabs">
-        <button class="tab-btn active" data-tab="radar">今日雷达</button>
-        <button class="tab-btn" data-tab="topics">专题雷达</button>
-        <button class="tab-btn" data-tab="releases">动态与周刊</button>
-        <button class="tab-btn" data-tab="classics">经典仓地图</button>
-        <button class="tab-btn" data-tab="saved">稍后精读 <span class="count-pill" id="saved-count">0</span></button>
-      </div>
-      <div class="meta-stamp" id="meta-stamp"></div>
-    </nav>
   </header>
 
-  <main class="container">
+  <main class="main">
     <div id="warnings-slot"></div>
-    <div id="view-root" class="section"></div>
+    <div id="view-root"></div>
   </main>
+
+  <footer class="footer">
+    <div id="footer-stamp"></div>
+    <div id="footer-links">零服务器 · 零日常 API 消耗 · GitHub Pages 自动构建</div>
+  </footer>
 
   <div id="toast" class="toast"></div>
 
@@ -614,6 +1036,29 @@
       const STORAGE_READ = "gh_everyday_classics_read_v1";
       const STORAGE_THEME = "gh_everyday_theme_v1";
 
+      const ICON = {
+        star: `<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z"/></svg>`,
+        bookmark: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>`,
+        bookmarkFill: `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>`,
+        arrow: `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>`,
+        check: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+        sun: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>`,
+        moon: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`
+      };
+
+      const LANG_COLORS = {
+        Python: "#3572A5",
+        Rust: "#dea584",
+        Go: "#00ADD8",
+        TypeScript: "#3178c6",
+        JavaScript: "#f1e05a",
+        C: "#7c8594",
+        "C++": "#f34b7d",
+        Java: "#b07219",
+        Shell: "#89e051",
+        Zig: "#ec915c"
+      };
+
       let currentData = JSON.parse(document.getElementById("initial-data").textContent);
       const manifest = JSON.parse(document.getElementById("archive-manifest").textContent);
       const snapshotCache = {};
@@ -623,6 +1068,8 @@
       let activeTrendingId = (currentData.trending[0] && currentData.trending[0].id) || "";
       let activeCommunityId = (currentData.community[0] && currentData.community[0].id) || "";
       let activeDigestId = (currentData.digests[0] && currentData.digests[0].id) || "";
+      let activeTopicFilter = "all";
+      let activeClassicFilter = "all";
       let searchQuery = "";
 
       function loadJSON(key, fallback) {
@@ -636,7 +1083,14 @@
       function saveState() {
         localStorage.setItem(STORAGE_SAVED, JSON.stringify(savedMap));
         localStorage.setItem(STORAGE_READ, JSON.stringify(readClassics));
-        document.getElementById("saved-count").textContent = Object.keys(savedMap).length;
+        updateSavedBadge();
+      }
+
+      function updateSavedBadge() {
+        const count = Object.keys(savedMap).length;
+        const el = document.getElementById("saved-count");
+        el.textContent = count;
+        el.style.display = count > 0 ? "inline-block" : "none";
       }
 
       function esc(str) {
@@ -650,8 +1104,27 @@
 
       function fmtStars(n) {
         if (n === null || n === undefined) return "";
-        if (n >= 1000) return (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "k";
+        if (n >= 1000) return (n / 1000).toFixed(n >= 10000 ? 1 : 1).replace(/\.0$/, "") + "k";
         return String(n);
+      }
+
+      function fmtShortDate(iso) {
+        if (!iso || iso.length < 10) return iso || "";
+        return iso.slice(5, 10);
+      }
+
+      function formatRepoName(fullName) {
+        if (!fullName || !fullName.includes("/")) return `<span class="name">${esc(fullName)}</span>`;
+        const idx = fullName.indexOf("/");
+        const owner = fullName.slice(0, idx);
+        const name = fullName.slice(idx + 1);
+        return `<span class="owner">${esc(owner)} / </span><span class="name">${esc(name)}</span>`;
+      }
+
+      function langDot(lang) {
+        if (!lang) return "";
+        const color = LANG_COLORS[lang] || "#8b949e";
+        return `<span><span class="lang-dot" style="background:${color}"></span>${esc(lang)}</span>`;
       }
 
       function matchesQuery(text) {
@@ -664,10 +1137,10 @@
         el.textContent = msg;
         el.classList.add("show");
         clearTimeout(showToast._t);
-        showToast._t = setTimeout(() => el.classList.remove("show"), 2000);
+        showToast._t = setTimeout(() => el.classList.remove("show"), 1900);
       }
 
-      function makeSaveButton(item) {
+      function makeBookmarkBtn(item) {
         const key = item.url;
         const isSaved = Boolean(savedMap[key]);
         const payload = esc(JSON.stringify({
@@ -677,29 +1150,50 @@
           note: item.summary || item.description || item.why || "",
           date: currentData.meta.date
         }));
-        return `<button class="mini-btn ${isSaved ? "saved" : ""}" data-save='${payload}'>${isSaved ? "★ 已收藏" : "☆ 稍后精读"}</button>`;
+        return `<button class="bookmark-btn ${isSaved ? "saved" : ""}" data-save='${payload}' title="${isSaved ? "取消收藏" : "加入稍后精读"}">${isSaved ? ICON.bookmarkFill : ICON.bookmark}</button>`;
       }
 
-      function renderHeaderMeta() {
+      function shortTrendingLabel(label) {
+        return label
+          .replace("全语言 · ", "")
+          .replace(" · 周榜", "");
+      }
+
+      function shortCommunityLabel(label) {
+        return label
+          .replace(" (100+)", "")
+          .replace(" (50+)", "")
+          .replace(" 工程热议", "");
+      }
+
+      function renderMeta() {
         document.getElementById("site-title").textContent = currentData.meta.title;
-        document.getElementById("site-subtitle").textContent = currentData.meta.subtitle;
-        document.getElementById("meta-stamp").textContent = `更新于 ${currentData.meta.generated_at}`;
-        document.getElementById("saved-count").textContent = Object.keys(savedMap).length;
+        document.getElementById("footer-stamp").textContent = `更新于 ${currentData.meta.generated_at}`;
+        updateSavedBadge();
+
+        // Auto-add quick edit config.yml link when hosted on *.github.io/<repo>/
+        const host = location.hostname;
+        if (host.endsWith(".github.io")) {
+          const user = host.split(".")[0];
+          const repo = location.pathname.split("/").filter(Boolean)[0];
+          if (user && repo) {
+            document.getElementById("footer-links").innerHTML =
+              `<a href="https://github.com/${esc(user)}/${esc(repo)}/blob/main/config.yml" target="_blank" rel="noopener">编辑 config.yml ${ICON.arrow}</a> · <a href="https://github.com/${esc(user)}/${esc(repo)}/actions" target="_blank" rel="noopener">Actions 日志 ${ICON.arrow}</a>`;
+          }
+        }
 
         const warnSlot = document.getElementById("warnings-slot");
         const warns = currentData.meta.warnings || [];
-        if (warns.length) {
-          warnSlot.innerHTML = `<div class="warn-banner">部分数据源本次拉取超时或受限（不影响其余内容）：${esc(warns.slice(0, 3).join("；"))}${warns.length > 3 ? ` 等 ${warns.length} 项` : ""}</div>`;
-        } else {
-          warnSlot.innerHTML = "";
-        }
+        warnSlot.innerHTML = warns.length
+          ? `<div class="warn-note">提示：${warns.length} 个数据源本次拉取超时（不影响其余内容）— ${esc(warns[0])}</div>`
+          : "";
       }
 
       function initDateSelect() {
         const sel = document.getElementById("date-select");
         const dates = (manifest.dates && manifest.dates.length) ? manifest.dates : [currentData.meta.date];
         sel.innerHTML = dates.map((d, idx) =>
-          `<option value="${esc(d)}">${esc(d)}${idx === 0 ? " (最新)" : ""}</option>`
+          `<option value="${esc(d)}">${esc(d)}${idx === 0 ? " · 最新" : ""}</option>`
         ).join("");
         sel.value = currentData.meta.date;
         sel.addEventListener("change", async () => {
@@ -716,9 +1210,9 @@
             snapshotCache[target] = json;
             currentData = json;
             render();
-            showToast(`已切换到 ${target} 的归档快照`);
-          } catch (err) {
-            showToast(`读取 ${target} 归档失败（本地 file:// 打开仅支持最新一天）`);
+            showToast(`已切换到 ${target}`);
+          } catch {
+            showToast(`无法加载 ${target} 归档`);
             sel.value = currentData.meta.date;
           }
         });
@@ -727,30 +1221,39 @@
       function renderRadarTab() {
         let html = "";
 
-        // 1. Daily Classic Spotlight
+        // 1. Hero Spotlight (Today's Classic)
         const sp = currentData.spotlight;
         if (sp && matchesQuery(`${sp.repo} ${sp.why} ${sp.focus} ${sp.group}`)) {
           const prompts = (sp.prompts || []).map(p => `<li>${esc(p)}</li>`).join("");
           html += `
             <section class="spotlight">
-              <div class="spotlight-head">
-                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                  <span class="spotlight-tag">今日 10 分钟经典精读 · ${sp.index}/${sp.total}</span>
-                  <a class="spotlight-repo" href="${esc(sp.url)}" target="_blank" rel="noopener">${esc(sp.repo)}</a>
-                  ${sp.stars ? `<span class="chip star">★ ${fmtStars(sp.stars)}</span>` : ""}
-                  <span class="chip cat">${esc(sp.group)}</span>
+              <div class="spotlight-grid">
+                <div style="min-width:0;flex:1;">
+                  <div class="spotlight-eyebrow">
+                    <span class="eyebrow-accent">今日 10 分钟经典精读</span>
+                    <span>·</span>
+                    <span>${sp.index} / ${sp.total}</span>
+                    <span>·</span>
+                    <span>${esc(sp.group)}</span>
+                  </div>
+                  <div class="spotlight-title-row">
+                    <a class="spotlight-repo" href="${esc(sp.url)}" target="_blank" rel="noopener">${formatRepoName(sp.repo)}</a>
+                    ${sp.stars ? `<span class="star-stat">${ICON.star} ${fmtStars(sp.stars)}</span>` : ""}
+                  </div>
+                  <p class="spotlight-why">${esc(sp.why)}</p>
+                  <p class="spotlight-focus">精读切入点：${esc(sp.focus)}</p>
                 </div>
-                <div style="display:flex;gap:6px;flex-wrap:wrap;">
-                  <a class="mini-btn wiki" href="${esc(sp.deepwiki)}" target="_blank" rel="noopener">DeepWiki 架构图 ↗</a>
-                  <a class="mini-btn" href="${esc(sp.url)}" target="_blank" rel="noopener">GitHub ↗</a>
-                  ${makeSaveButton({ repo: sp.repo, url: sp.url, deepwiki: sp.deepwiki, why: sp.why })}
+                <div class="spotlight-cta">
+                  <a class="btn-primary" href="${esc(sp.deepwiki)}" target="_blank" rel="noopener">DeepWiki 架构图 ${ICON.arrow}</a>
+                  <div class="btn-row">
+                    <a class="btn-ghost" href="${esc(sp.url)}" target="_blank" rel="noopener">GitHub ${ICON.arrow}</a>
+                    ${makeBookmarkBtn({ repo: sp.repo, url: sp.url, deepwiki: sp.deepwiki, why: sp.why })}
+                  </div>
                 </div>
               </div>
-              <div class="spotlight-why">${esc(sp.why)}</div>
-              <div class="spotlight-focus"><strong>精读切入点：</strong>${esc(sp.focus)}</div>
               ${prompts ? `
-                <details class="prompts-details">
-                  <summary>展开 4 个架构思考题（带着问题看 DeepWiki 更容易出灵感）</summary>
+                <details class="prompts-box">
+                  <summary>展开 4 个架构思考题（带着问题看 DeepWiki 更易出灵感） ▾</summary>
                   <ol class="prompts-list">${prompts}</ol>
                 </details>
               ` : ""}
@@ -758,97 +1261,95 @@
           `;
         }
 
-        // 2. Quick external portal links (zero API cost)
-        html += `
-          <div class="quick-bar">
-            <span class="quick-label">深度探索直达：</span>
-            <a class="quick-link" href="https://ossinsight.io/trending" target="_blank" rel="noopener">OSS Insight 趋势 ↗</a>
-            <a class="quick-link" href="https://trendshift.io/" target="_blank" rel="noopener">Trendshift 榜单 ↗</a>
-            <a class="quick-link" href="https://star-history.com/" target="_blank" rel="noopener">Star History 曲线 ↗</a>
-            <a class="quick-link" href="https://deepwiki.com/" target="_blank" rel="noopener">DeepWiki 拆仓 ↗</a>
-            <a class="quick-link" href="https://news.ycombinator.com/show" target="_blank" rel="noopener">Show HN ↗</a>
-          </div>
-        `;
-
-        // 3. Two-column main grid: Trending + Community
+        // 2. Editorial Split: Left Trending, Right Community + Quick Tools
         const trendList = currentData.trending || [];
         const trendGroup = trendList.find(g => g.id === activeTrendingId) || trendList[0];
-        const trendPills = trendList.map(g =>
-          `<button class="pill ${trendGroup && g.id === trendGroup.id ? "active" : ""}" data-trending="${esc(g.id)}">${esc(g.label)}</button>`
+        const trendTabs = trendList.map(g =>
+          `<button class="subtab ${trendGroup && g.id === trendGroup.id ? "active" : ""}" data-trending="${esc(g.id)}">${esc(shortTrendingLabel(g.label))}</button>`
         ).join("");
 
-        let trendItemsHtml = "";
+        let trendRows = "";
         if (trendGroup && trendGroup.items.length) {
           const filtered = trendGroup.items.filter(it => matchesQuery(`${it.title} ${it.repo} ${it.summary}`));
-          trendItemsHtml = filtered.length ? filtered.map(it => `
-            <li class="item-row">
-              <div class="item-top">
-                <a class="item-title mono" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo || it.title)}</a>
-                <div style="display:flex;gap:5px;flex-shrink:0;">
-                  ${it.deepwiki ? `<a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki</a>` : ""}
-                  ${makeSaveButton(it)}
+          trendRows = filtered.length ? filtered.map((it, idx) => `
+            <li class="feed-row">
+              <span class="rank-num">${String(idx + 1).padStart(2, "0")}</span>
+              <div class="feed-body">
+                <div class="feed-top">
+                  <a class="repo-link" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoName(it.repo || it.title)}</a>
+                  <div class="row-actions">
+                    ${it.deepwiki ? `<a class="subtle-pill" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>` : ""}
+                    ${makeBookmarkBtn(it)}
+                  </div>
                 </div>
+                ${it.summary ? `<p class="feed-desc">${esc(it.summary)}</p>` : ""}
               </div>
-              ${it.summary ? `<div class="item-summary">${esc(it.summary)}</div>` : ""}
             </li>
-          `).join("") : `<div class="empty-state">当前筛选条件下没有匹配条目</div>`;
+          `).join("") : `<div class="empty">没有匹配的趋势仓库</div>`;
         } else {
-          trendItemsHtml = `<div class="empty-state">${trendGroup && trendGroup.error ? "拉取失败：" + esc(trendGroup.error) : "暂无数据"}</div>`;
+          trendRows = `<div class="empty">${trendGroup && trendGroup.error ? "拉取失败：" + esc(trendGroup.error) : "暂无数据"}</div>`;
         }
 
         const commList = currentData.community || [];
         const commGroup = commList.find(g => g.id === activeCommunityId) || commList[0];
-        const commPills = commList.map(g =>
-          `<button class="pill ${commGroup && g.id === commGroup.id ? "active" : ""}" data-comm="${esc(g.id)}">${esc(g.label)}</button>`
+        const commTabs = commList.map(g =>
+          `<button class="subtab ${commGroup && g.id === commGroup.id ? "active" : ""}" data-comm="${esc(g.id)}">${esc(shortCommunityLabel(g.label))}</button>`
         ).join("");
 
-        let commItemsHtml = "";
+        let commRows = "";
         if (commGroup && commGroup.items.length) {
           const filtered = commGroup.items.filter(it => matchesQuery(`${it.title} ${it.repo} ${it.summary}`));
-          commItemsHtml = filtered.length ? filtered.map(it => `
-            <li class="item-row">
-              <div class="item-top">
-                <a class="item-title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-                <div style="display:flex;gap:5px;flex-shrink:0;">
-                  ${makeSaveButton(it)}
+          commRows = filtered.length ? filtered.map(it => `
+            <li class="feed-row">
+              <div class="feed-body">
+                <div class="feed-top">
+                  <a class="article-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+                  <div class="row-actions">
+                    ${makeBookmarkBtn(it)}
+                  </div>
+                </div>
+                <div class="feed-meta">
+                  ${it.summary ? `<span>${esc(it.summary)}</span>` : ""}
+                  ${it.published ? `<span>${esc(fmtShortDate(it.published))}</span>` : ""}
+                  ${it.comments_url ? `<a class="meta-link" href="${esc(it.comments_url)}" target="_blank" rel="noopener">讨论区 ${ICON.arrow}</a>` : ""}
+                  ${it.deepwiki ? `<a class="meta-link" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>` : ""}
                 </div>
               </div>
-              ${it.summary ? `<div class="item-summary">${esc(it.summary)}</div>` : ""}
-              <div class="item-actions">
-                ${it.published ? `<span>${esc(it.published)}</span>` : ""}
-                ${it.comments_url ? `<a class="mini-btn" href="${esc(it.comments_url)}" target="_blank" rel="noopener">讨论区排雷 ↗</a>` : ""}
-                ${it.deepwiki ? `<a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki (${esc(it.repo)})</a>` : ""}
-              </div>
             </li>
-          `).join("") : `<div class="empty-state">当前筛选条件下没有匹配条目</div>`;
+          `).join("") : `<div class="empty">没有匹配的社区条目</div>`;
         } else {
-          commItemsHtml = `<div class="empty-state">${commGroup && commGroup.error ? "拉取失败：" + esc(commGroup.error) : "暂无数据"}</div>`;
+          commRows = `<div class="empty">${commGroup && commGroup.error ? "拉取失败：" + esc(commGroup.error) : "暂无数据"}</div>`;
         }
 
         html += `
-          <div class="grid-2">
-            <div class="panel">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">GitHub Trending 趋势</h2>
-                  <p class="panel-desc">日榜抓 1 天爆火，周榜抓持续爬坡</p>
-                </div>
-                ${trendGroup && trendGroup.badge ? `<span class="chip cat">${esc(trendGroup.badge)}</span>` : ""}
+          <div class="editorial-split">
+            <section>
+              <div class="section-head">
+                <h2 class="section-title">GitHub Trending</h2>
+                <span class="section-sub">${esc(trendGroup && trendGroup.badge ? trendGroup.badge : "日榜爆火 · 周榜爬坡")}</span>
               </div>
-              <div class="pills">${trendPills}</div>
-              <ul class="item-list">${trendItemsHtml}</ul>
-            </div>
+              <div class="subtabs">${trendTabs}</div>
+              <ul class="feed-list">${trendRows}</ul>
+            </section>
 
-            <div class="panel">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">社区排雷精选</h2>
-                  <p class="panel-desc">${esc(commGroup ? commGroup.description : "")}</p>
+            <aside>
+              <div class="section-head">
+                <h2 class="section-title">社区排雷精选</h2>
+                <span class="section-sub">高赞过滤 · 避坑指南</span>
+              </div>
+              <div class="subtabs">${commTabs}</div>
+              <ul class="feed-list">${commRows}</ul>
+
+              <div class="tools-box">
+                <h3 class="tools-title">深度探索工具</h3>
+                <div class="tools-grid">
+                  <a class="tool-link" href="https://ossinsight.io/trending" target="_blank" rel="noopener"><span>OSS Insight</span>${ICON.arrow}</a>
+                  <a class="tool-link" href="https://trendshift.io/" target="_blank" rel="noopener"><span>Trendshift</span>${ICON.arrow}</a>
+                  <a class="tool-link" href="https://star-history.com/" target="_blank" rel="noopener"><span>Star History</span>${ICON.arrow}</a>
+                  <a class="tool-link" href="https://deepwiki.com/" target="_blank" rel="noopener"><span>DeepWiki</span>${ICON.arrow}</a>
                 </div>
               </div>
-              <div class="pills">${commPills}</div>
-              <ul class="item-list">${commItemsHtml}</ul>
-            </div>
+            </aside>
           </div>
         `;
         return html;
@@ -856,116 +1357,140 @@
 
       function renderTopicsTab() {
         const groups = currentData.radar || [];
-        if (!groups.length) return `<div class="empty-state">未配置专题雷达查询</div>`;
-        return groups.map(grp => {
+        if (!groups.length) return `<div class="empty">未配置专题雷达</div>`;
+
+        const pills = [
+          `<button class="filter-pill ${activeTopicFilter === "all" ? "active" : ""}" data-topic-filter="all">全部专题</button>`,
+          ...groups.map(g =>
+            `<button class="filter-pill ${activeTopicFilter === g.id ? "active" : ""}" data-topic-filter="${esc(g.id)}">${esc(g.label.replace(/^[^·]+·\s*/, ""))}</button>`
+          )
+        ].join("");
+
+        const visibleGroups = activeTopicFilter === "all" ? groups : groups.filter(g => g.id === activeTopicFilter);
+
+        const sections = visibleGroups.map(grp => {
           const filtered = (grp.items || []).filter(it =>
             matchesQuery(`${it.repo} ${it.description} ${it.language} ${(it.topics || []).join(" ")}`)
           );
           const cards = filtered.length ? filtered.map(it => `
             <article class="card">
               <div>
-                <div class="item-top">
-                  <a class="item-title mono" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo)}</a>
-                  <span class="chip star">★ ${fmtStars(it.stars)}</span>
+                <div class="card-head">
+                  <a class="repo-link" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoName(it.repo)}</a>
+                  <span class="star-stat">${ICON.star} ${fmtStars(it.stars)}</span>
                 </div>
-                <p class="card-desc">${esc(it.description || "（无简介）")}</p>
+                <p class="card-desc">${esc(it.description || "暂无简介")}</p>
               </div>
-              <div class="item-actions">
-                ${it.language ? `<span class="chip lang">${esc(it.language)}</span>` : ""}
-                ${it.created_at ? `<span class="chip">建于 ${esc(it.created_at)}</span>` : ""}
-                <a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki</a>
-                ${makeSaveButton(it)}
+              <div class="card-foot">
+                <div class="meta-inline">
+                  ${langDot(it.language)}
+                  ${it.created_at ? `<span>建于 ${esc(it.created_at)}</span>` : ""}
+                </div>
+                <div class="row-actions">
+                  <a class="subtle-pill" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>
+                  ${makeBookmarkBtn(it)}
+                </div>
               </div>
             </article>
-          `).join("") : `<div class="empty-state">${grp.error ? "查询受限/失败：" + esc(grp.error) : "无匹配仓库"}</div>`;
+          `).join("") : `<div class="empty">${grp.error ? "查询失败：" + esc(grp.error) : "无匹配仓库"}</div>`;
 
           return `
-            <div class="group-heading">
-              <div>
-                <h3>${esc(grp.label)}</h3>
-                <div class="panel-desc">${esc(grp.description)}</div>
+            <section class="group-block">
+              <div class="group-header">
+                <div>
+                  <h2 class="group-title">${esc(grp.label)}</h2>
+                  <p class="group-desc">${esc(grp.description)}</p>
+                </div>
+                <span class="section-sub">${filtered.length} 个仓库</span>
               </div>
-              <span>${filtered.length} 个仓库</span>
-            </div>
-            <div class="grid-cards">${cards}</div>
+              <div class="cards-2">${cards}</div>
+            </section>
           `;
         }).join("");
+
+        return `
+          <div class="filter-bar">
+            <div class="filter-pills">${pills}</div>
+          </div>
+          ${sections}
+        `;
       }
 
       function renderReleasesTab() {
         const rels = (currentData.releases || []).filter(it =>
           matchesQuery(`${it.repo} ${it.category} ${it.tag} ${it.notes} ${it.description}`)
         );
-        const relHtml = rels.length ? rels.map(it => `
-          <li class="item-row">
-            <div class="item-top">
-              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                <a class="item-title mono" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo)}</a>
-                <span class="chip cat">${esc(it.category)}</span>
-                ${it.tag ? `<a class="chip rel" href="${esc(it.release_url)}" target="_blank" rel="noopener">${esc(it.tag)}</a>` : ""}
-                ${it.stars ? `<span class="chip star">★ ${fmtStars(it.stars)}</span>` : ""}
+
+        const relRows = rels.length ? rels.map(it => `
+          <li class="release-row">
+            <div class="rel-date">${esc(fmtShortDate(it.published) || "--")}</div>
+            <div class="feed-body">
+              <div class="feed-top">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <a class="repo-link" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoName(it.repo)}</a>
+                  ${it.tag ? `<a class="rel-tag" href="${esc(it.release_url)}" target="_blank" rel="noopener">${esc(it.tag)}</a>` : ""}
+                </div>
+                <div class="row-actions">
+                  <a class="subtle-pill" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>
+                  ${makeBookmarkBtn({ repo: it.repo, url: it.release_url, deepwiki: it.deepwiki, summary: `${it.tag} ${it.notes || it.description}` })}
+                </div>
               </div>
-              <div style="display:flex;gap:5px;flex-shrink:0;">
-                <a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki</a>
-                ${makeSaveButton({ repo: it.repo, url: it.release_url, deepwiki: it.deepwiki, summary: `${it.tag} ${it.notes || it.description}` })}
+              <p class="feed-desc">${esc(it.notes || it.description || "暂无版本摘要")}</p>
+              <div class="feed-meta">
+                <span class="rel-cat">${esc(it.category)}</span>
+                ${it.stars ? `<span class="star-stat" style="font-size:11.5px;">${ICON.star} ${fmtStars(it.stars)}</span>` : ""}
+                ${langDot(it.language)}
               </div>
-            </div>
-            <div class="item-summary">${esc(it.notes || it.description || "暂无 Release 摘要")}</div>
-            <div class="item-actions">
-              ${it.published ? `<span>发布于 ${esc(it.published)}</span>` : ""}
-              ${it.language ? `<span class="chip lang">${esc(it.language)}</span>` : ""}
             </div>
           </li>
-        `).join("") : `<div class="empty-state">无匹配的关注仓库</div>`;
+        `).join("") : `<div class="empty">无匹配的关注仓库</div>`;
 
         const digestList = currentData.digests || [];
         const digestGroup = digestList.find(g => g.id === activeDigestId) || digestList[0];
-        const digestPills = digestList.map(g =>
-          `<button class="pill ${digestGroup && g.id === digestGroup.id ? "active" : ""}" data-digest="${esc(g.id)}">${esc(g.label)}</button>`
+        const digestTabs = digestList.map(g =>
+          `<button class="subtab ${digestGroup && g.id === digestGroup.id ? "active" : ""}" data-digest="${esc(g.id)}">${esc(g.label.replace(/\s*\(.*\)/, ""))}</button>`
         ).join("");
 
-        let digestHtml = "";
+        let digestRows = "";
         if (digestGroup && digestGroup.items.length) {
           const filtered = digestGroup.items.filter(it => matchesQuery(`${it.title} ${it.summary}`));
-          digestHtml = filtered.length ? filtered.map(it => `
-            <li class="item-row">
-              <div class="item-top">
-                <a class="item-title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-                ${makeSaveButton(it)}
-              </div>
-              ${it.summary ? `<div class="item-summary">${esc(it.summary)}</div>` : ""}
-              <div class="item-actions">
-                ${it.published ? `<span>${esc(it.published)}</span>` : ""}
-                ${it.deepwiki ? `<a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki</a>` : ""}
+          digestRows = filtered.length ? filtered.map(it => `
+            <li class="feed-row">
+              <div class="feed-body">
+                <div class="feed-top">
+                  <a class="article-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+                  <div class="row-actions">${makeBookmarkBtn(it)}</div>
+                </div>
+                ${it.summary ? `<p class="feed-desc">${esc(it.summary)}</p>` : ""}
+                <div class="feed-meta">
+                  ${it.published ? `<span>${esc(it.published)}</span>` : ""}
+                  ${it.deepwiki ? `<a class="meta-link" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>` : ""}
+                </div>
               </div>
             </li>
-          `).join("") : `<div class="empty-state">无匹配周刊条目</div>`;
+          `).join("") : `<div class="empty">无匹配周刊条目</div>`;
         } else {
-          digestHtml = `<div class="empty-state">${digestGroup && digestGroup.error ? "拉取失败：" + esc(digestGroup.error) : "暂无数据"}</div>`;
+          digestRows = `<div class="empty">${digestGroup && digestGroup.error ? "拉取失败：" + esc(digestGroup.error) : "暂无数据"}</div>`;
         }
 
         return `
-          <div class="grid-2">
-            <div class="panel">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">核心关注仓 Releases 动态</h2>
-                  <p class="panel-desc">按最近发布时间倒序，追踪沙箱 / API 网关 / Agent 基建演进</p>
-                </div>
+          <div class="editorial-split">
+            <section>
+              <div class="section-head">
+                <h2 class="section-title">核心仓 Releases 时间线</h2>
+                <span class="section-sub">沙箱 · API 网关 · Agent 基建</span>
               </div>
-              <ul class="item-list">${relHtml}</ul>
-            </div>
+              <ul class="feed-list">${relRows}</ul>
+            </section>
 
-            <div class="panel">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">周刊与高质量博客兜底</h2>
-                  <p class="panel-desc">每周扫一眼，防止漏掉真正破圈的硬核项目</p>
-                </div>
+            <aside>
+              <div class="section-head">
+                <h2 class="section-title">周刊与博客兜底</h2>
+                <span class="section-sub">每周防漏</span>
               </div>
-              <div class="pills">${digestPills}</div>
-              <ul class="item-list">${digestHtml}</ul>
-            </div>
+              <div class="subtabs">${digestTabs}</div>
+              <ul class="feed-list">${digestRows}</ul>
+            </aside>
           </div>
         `;
       }
@@ -976,17 +1501,18 @@
         const doneCount = groups.reduce((acc, g) => acc + g.items.filter(i => readClassics[i.repo]).length, 0);
         const pct = total ? Math.round((doneCount / total) * 100) : 0;
 
-        let html = `
-          <div class="progress-box">
-            <div>
-              <strong>AI 时代经典仓精读进度：${doneCount} / ${total} (${pct}%)</strong>
-              <div class="panel-desc">打卡状态保存在本地浏览器；点 DeepWiki 可在 10 分钟内看清核心架构</div>
-            </div>
-            <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
-          </div>
-        `;
+        const pills = [
+          `<button class="filter-pill ${activeClassicFilter === "all" ? "active" : ""}" data-classic-filter="all">全部 (${total})</button>`,
+          ...groups.map((g, idx) =>
+            `<button class="filter-pill ${activeClassicFilter === String(idx) ? "active" : ""}" data-classic-filter="${idx}">${esc(g.group.replace(/（.*）/, ""))}</button>`
+          )
+        ].join("");
 
-        html += groups.map(grp => {
+        const visibleGroups = activeClassicFilter === "all"
+          ? groups
+          : [groups[Number(activeClassicFilter)]].filter(Boolean);
+
+        const sections = visibleGroups.map(grp => {
           const filtered = grp.items.filter(it => matchesQuery(`${it.repo} ${it.why} ${it.focus} ${grp.group}`));
           if (!filtered.length) return "";
           const cards = filtered.map(it => {
@@ -994,35 +1520,48 @@
             return `
               <article class="card ${isRead ? "is-read" : ""}">
                 <div>
-                  <div class="item-top">
-                    <a class="item-title mono" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo)}</a>
-                    <div style="display:flex;gap:5px;align-items:center;">
-                      ${it.stars ? `<span class="chip star">★ ${fmtStars(it.stars)}</span>` : ""}
-                      ${it.language ? `<span class="chip lang">${esc(it.language)}</span>` : ""}
-                    </div>
+                  <div class="card-head">
+                    <a class="repo-link" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoName(it.repo)}</a>
+                    ${it.stars ? `<span class="star-stat">${ICON.star} ${fmtStars(it.stars)}</span>` : ""}
                   </div>
-                  <p class="card-desc">${esc(it.why)}</p>
-                  <div class="card-focus"><strong>精读重点：</strong>${esc(it.focus)}</div>
+                  <p class="card-desc" style="-webkit-line-clamp:3;">${esc(it.why)}</p>
+                  <div class="card-focus">${esc(it.focus)}</div>
                 </div>
-                <div class="item-actions">
-                  <a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ↗</a>
-                  <button class="mini-btn ${isRead ? "done" : ""}" data-read="${esc(it.repo)}">${isRead ? "✓ 已精读" : "○ 标记已读"}</button>
-                  ${makeSaveButton(it)}
+                <div class="card-foot">
+                  <div class="meta-inline">
+                    ${langDot(it.language)}
+                    <button class="read-toggle ${isRead ? "done" : ""}" data-read="${esc(it.repo)}">${isRead ? ICON.check + " 已精读" : "标记已读"}</button>
+                  </div>
+                  <div class="row-actions">
+                    <a class="subtle-pill" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>
+                    ${makeBookmarkBtn(it)}
+                  </div>
                 </div>
               </article>
             `;
           }).join("");
 
           return `
-            <div class="group-heading">
-              <h3>${esc(grp.group)}</h3>
-              <span>${filtered.length} 个经典仓</span>
-            </div>
-            <div class="grid-cards">${cards}</div>
+            <section class="group-block">
+              <div class="group-header">
+                <h2 class="group-title">${esc(grp.group)}</h2>
+                <span class="section-sub">${filtered.length} 个经典仓</span>
+              </div>
+              <div class="cards-2">${cards}</div>
+            </section>
           `;
         }).join("");
 
-        return html;
+        return `
+          <div class="filter-bar">
+            <div class="filter-pills">${pills}</div>
+            <div class="progress-inline">
+              <span>已精读 ${doneCount} / ${total}</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>
+          </div>
+          ${sections || `<div class="empty">无匹配的经典仓</div>`}
+        `;
       }
 
       function renderSavedTab() {
@@ -1030,46 +1569,44 @@
           .filter(it => matchesQuery(`${it.title} ${it.note} ${it.url}`))
           .sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
 
-        const header = `
-          <div class="progress-box" style="margin-bottom:14px;">
-            <div>
-              <strong>稍后精读清单（共 ${items.length} 条）</strong>
-              <div class="panel-desc">仅保存在你当前浏览器 localStorage，可一键复制为 Markdown 贴到 Obsidian / Notion</div>
+        const rows = items.length ? items.map(it => `
+          <li class="feed-row">
+            <div class="feed-body">
+              <div class="feed-top">
+                <a class="repo-link" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoName(it.title)}</a>
+                <div class="row-actions">
+                  ${it.deepwiki ? `<a class="subtle-pill" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki ${ICON.arrow}</a>` : ""}
+                  <button class="subtle-pill" data-remove-saved="${esc(it.url)}">移除</button>
+                </div>
+              </div>
+              ${it.note ? `<p class="feed-desc">${esc(it.note)}</p>` : ""}
+              <div class="feed-meta"><span>收藏于 ${esc(it.date || "")}</span></div>
             </div>
-            <div style="display:flex;gap:8px;">
-              <button class="btn" id="export-md-btn" type="button">复制 Markdown</button>
-              <button class="btn" id="clear-saved-btn" type="button">清空收藏</button>
-            </div>
-          </div>
-        `;
+          </li>
+        `).join("") : `<div class="empty">还没有收藏项目。浏览时点击书签图标即可加入稍后精读。</div>`;
 
-        if (!items.length) {
-          return header + `<div class="panel"><div class="empty-state">还没有收藏任何仓库。早上刷到感兴趣的点一下 “☆ 稍后精读” 就会出现在这里。</div></div>`;
-        }
-
-        const list = items.map(it => `
-          <li class="item-row">
-            <div class="item-top">
-              <a class="item-title mono" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-              <div style="display:flex;gap:6px;">
-                ${it.deepwiki ? `<a class="mini-btn wiki" href="${esc(it.deepwiki)}" target="_blank" rel="noopener">DeepWiki</a>` : ""}
-                <button class="mini-btn" data-remove-saved="${esc(it.url)}">移除</button>
+        return `
+          <div class="saved-wrap">
+            <div class="section-head" style="margin-bottom:8px;">
+              <div>
+                <h2 class="section-title">稍后精读（${items.length}）</h2>
+                <span class="section-sub">保存在本地浏览器，可一键导出 Markdown 笔记</span>
+              </div>
+              <div class="row-actions">
+                <button class="btn-ghost" id="export-md-btn" type="button">复制 Markdown</button>
+                <button class="btn-ghost" id="clear-saved-btn" type="button">清空</button>
               </div>
             </div>
-            ${it.note ? `<div class="item-summary">${esc(it.note)}</div>` : ""}
-            <div class="item-actions"><span>收藏于 ${esc(it.date || "")}</span></div>
-          </li>
-        `).join("");
-
-        return header + `<div class="panel"><ul class="item-list">${list}</ul></div>`;
+            <ul class="feed-list">${rows}</ul>
+          </div>
+        `;
       }
 
       function render() {
-        renderHeaderMeta();
-        document.querySelectorAll(".tab-btn").forEach(btn => {
+        renderMeta();
+        document.querySelectorAll(".nav-tab").forEach(btn => {
           btn.classList.toggle("active", btn.dataset.tab === activeTab);
         });
-
         const root = document.getElementById("view-root");
         if (activeTab === "radar") root.innerHTML = renderRadarTab();
         else if (activeTab === "topics") root.innerHTML = renderTopicsTab();
@@ -1078,30 +1615,50 @@
         else if (activeTab === "saved") root.innerHTML = renderSavedTab();
       }
 
-      // Event Delegation
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem(STORAGE_THEME, theme);
+        document.getElementById("theme-toggle").innerHTML = theme === "dark" ? ICON.sun : ICON.moon;
+      }
+
+      // Event bindings
+      document.getElementById("brand-home").addEventListener("click", () => {
+        activeTab = "radar";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
       document.getElementById("main-tabs").addEventListener("click", (e) => {
-        const btn = e.target.closest(".tab-btn");
+        const btn = e.target.closest(".nav-tab");
         if (!btn) return;
         activeTab = btn.dataset.tab;
         render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
       });
 
       document.getElementById("view-root").addEventListener("click", (e) => {
-        const trendBtn = e.target.closest("[data-trending]");
+        const t = e.target;
+        const trendBtn = t.closest("[data-trending]");
         if (trendBtn) { activeTrendingId = trendBtn.dataset.trending; render(); return; }
 
-        const commBtn = e.target.closest("[data-comm]");
+        const commBtn = t.closest("[data-comm]");
         if (commBtn) { activeCommunityId = commBtn.dataset.comm; render(); return; }
 
-        const digBtn = e.target.closest("[data-digest]");
+        const digBtn = t.closest("[data-digest]");
         if (digBtn) { activeDigestId = digBtn.dataset.digest; render(); return; }
 
-        const saveBtn = e.target.closest("[data-save]");
+        const topicBtn = t.closest("[data-topic-filter]");
+        if (topicBtn) { activeTopicFilter = topicBtn.dataset.topicFilter; render(); return; }
+
+        const classicBtn = t.closest("[data-classic-filter]");
+        if (classicBtn) { activeClassicFilter = classicBtn.dataset.classicFilter; render(); return; }
+
+        const saveBtn = t.closest("[data-save]");
         if (saveBtn) {
           const item = JSON.parse(saveBtn.dataset.save);
           if (savedMap[item.url]) {
             delete savedMap[item.url];
-            showToast("已从稍后精读移除");
+            showToast("已取消收藏");
           } else {
             savedMap[item.url] = { ...item, savedAt: Date.now() };
             showToast("已加入稍后精读");
@@ -1111,7 +1668,7 @@
           return;
         }
 
-        const rmBtn = e.target.closest("[data-remove-saved]");
+        const rmBtn = t.closest("[data-remove-saved]");
         if (rmBtn) {
           delete savedMap[rmBtn.dataset.removeSaved];
           saveState();
@@ -1119,7 +1676,7 @@
           return;
         }
 
-        const readBtn = e.target.closest("[data-read]");
+        const readBtn = t.closest("[data-read]");
         if (readBtn) {
           const repo = readBtn.dataset.read;
           if (readClassics[repo]) delete readClassics[repo];
@@ -1129,18 +1686,19 @@
           return;
         }
 
-        if (e.target.id === "export-md-btn") {
+        if (t.id === "export-md-btn") {
           const lines = Object.values(savedMap).map(it =>
             `- [${it.title}](${it.url})${it.deepwiki ? ` ([DeepWiki](${it.deepwiki}))` : ""}${it.note ? ` — ${it.note}` : ""}`
           );
+          if (!lines.length) return showToast("收藏夹为空");
           navigator.clipboard.writeText(lines.join("\n"))
             .then(() => showToast("已复制 Markdown 到剪贴板"))
-            .catch(() => showToast("复制失败，请检查浏览器剪贴板权限"));
+            .catch(() => showToast("复制失败，请检查剪贴板权限"));
           return;
         }
 
-        if (e.target.id === "clear-saved-btn") {
-          if (Object.keys(savedMap).length && confirm("确定清空所有稍后精读收藏吗？")) {
+        if (t.id === "clear-saved-btn") {
+          if (Object.keys(savedMap).length && confirm("确定清空所有收藏吗？")) {
             savedMap = {};
             saveState();
             render();
@@ -1148,21 +1706,30 @@
         }
       });
 
-      document.getElementById("search-input").addEventListener("input", (e) => {
+      const searchEl = document.getElementById("search-input");
+      searchEl.addEventListener("input", (e) => {
         searchQuery = e.target.value.trim().toLowerCase();
         render();
       });
 
-      // Theme persistence
-      const savedTheme = localStorage.getItem(STORAGE_THEME) || "dark";
-      document.documentElement.setAttribute("data-theme", savedTheme);
-      document.getElementById("theme-toggle").addEventListener("click", () => {
-        const cur = document.documentElement.getAttribute("data-theme");
-        const next = cur === "dark" ? "light" : "dark";
-        document.documentElement.setAttribute("data-theme", next);
-        localStorage.setItem(STORAGE_THEME, next);
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "/" && document.activeElement !== searchEl && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
+          e.preventDefault();
+          searchEl.focus();
+        } else if (e.key === "Escape" && document.activeElement === searchEl) {
+          searchEl.value = "";
+          searchQuery = "";
+          searchEl.blur();
+          render();
+        }
       });
 
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme");
+        applyTheme(cur === "dark" ? "light" : "dark");
+      });
+
+      applyTheme(localStorage.getItem(STORAGE_THEME) || "dark");
       initDateSelect();
       render();
     })();
