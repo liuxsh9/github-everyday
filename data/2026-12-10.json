@@ -1,0 +1,2851 @@
+{
+  "meta": {
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10 19:12 CST",
+    "title": "GitHub Everyday",
+    "subtitle": "每天 10 分钟 · 热点趋势 · 社区排雷 · AI 时代经典仓",
+    "warnings": []
+  },
+  "spotlight": {
+    "repo": "BurntSushi/ripgrep",
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "deepwiki": "https://deepwiki.com/BurntSushi/ripgrep",
+    "why": "几乎所有 Coding Agent 默认的代码搜索底座，理解高性能文本检索与目录遍历的巅峰工程。",
+    "focus": "SIMD/DFA 正则加速、并行文件遍历与 .gitignore 规则引擎。",
+    "stars": 71036,
+    "language": "Rust",
+    "group": "代码感知、检索与编辑（Agent 的眼睛与手）",
+    "index": 1,
+    "total": 26,
+    "prompts": [
+      "它最核心的 2~3 个抽象（数据结构 / 接口边界）是什么？",
+      "一条典型主链路（从请求进入到结果返回）经过哪些核心模块？",
+      "它在性能、安全、隔离级别或易用性上做了什么关键取舍？",
+      "如果只保留 20% 的核心思想写一个极简版，我该借鉴哪部分？"
+    ]
+  },
+  "trending": [
+    {
+      "id": "daily-all",
+      "label": "全语言 · 日榜",
+      "badge": "1天爆火",
+      "description": "",
+      "source_url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+      "items": [
+        {
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "summary": "Chrome DevTools for coding agents https://developer.chrome.com/docs/devtools/agents Chrome DevTools for agents Chrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) contr…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "deepwiki": "https://deepwiki.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. https://magnitude.dev Magnitude Run powerful open models on the…",
+          "published": "",
+          "comments_url": "",
+          "repo": "magnitudedev/magnitude",
+          "deepwiki": "https://deepwiki.com/magnitudedev/magnitude"
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacke…",
+          "published": "",
+          "comments_url": "",
+          "repo": "BitterSecurity/Decepticon",
+          "deepwiki": "https://deepwiki.com/BitterSecurity/Decepticon"
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features • Quickstart • Noteboo…",
+          "published": "",
+          "comments_url": "",
+          "repo": "unslothai/unsloth",
+          "deepwiki": "https://deepwiki.com/unslothai/unsloth"
+        },
+        {
+          "title": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "summary": "Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn o…",
+          "published": "",
+          "comments_url": "",
+          "repo": "hindsightai/hindsight",
+          "deepwiki": "https://deepwiki.com/hindsightai/hindsight"
+        },
+        {
+          "title": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and nativ…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ruvnet/ruflo",
+          "deepwiki": "https://deepwiki.com/ruvnet/ruflo"
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Z…",
+          "published": "",
+          "comments_url": "",
+          "repo": "mksglu/context-mode",
+          "deepwiki": "https://deepwiki.com/mksglu/context-mode"
+        },
+        {
+          "title": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. https://locallyuncensored.com Locally Uncensor…",
+          "published": "",
+          "comments_url": "",
+          "repo": "PurpleDoubleD/locally-uncensored",
+          "deepwiki": "https://deepwiki.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "title": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify,…",
+          "published": "",
+          "comments_url": "",
+          "repo": "langbot-app/LangBot",
+          "deepwiki": "https://deepwiki.com/langbot-app/LangBot"
+        },
+        {
+          "title": "ethanplusai/sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. https://sellbird.ai…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ethanplusai/sellbird",
+          "deepwiki": "https://deepwiki.com/ethanplusai/sellbird"
+        },
+        {
+          "title": "rancher/rancher",
+          "url": "https://github.com/rancher/rancher",
+          "summary": "Complete container management platform http://rancher.com Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, mee…",
+          "published": "",
+          "comments_url": "",
+          "repo": "rancher/rancher",
+          "deepwiki": "https://deepwiki.com/rancher/rancher"
+        },
+        {
+          "title": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. https://mp.jobleap4u…",
+          "published": "",
+          "comments_url": "",
+          "repo": "XiaomingX/ai-money-maker-handbook",
+          "deepwiki": "https://deepwiki.com/XiaomingX/ai-money-maker-handbook"
+        },
+        {
+          "title": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "summary": "Free and Open Source, Distributed, RESTful Search Engine https://www.elastic.co/products/elasticsearch Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed an…",
+          "published": "",
+          "comments_url": "",
+          "repo": "elastic/elasticsearch",
+          "deepwiki": "https://deepwiki.com/elastic/elasticsearch"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "weekly-all",
+      "label": "全语言 · 周榜",
+      "badge": "持续爬坡",
+      "description": "",
+      "source_url": "https://mshibanami.github.io/GitHubTrendingRSS/weekly/all.xml",
+      "items": [
+        {
+          "title": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "summary": "The Open Standard for Generative UI https://www.openui.com OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnost…",
+          "published": "",
+          "comments_url": "",
+          "repo": "thesysdev/openui",
+          "deepwiki": "https://deepwiki.com/thesysdev/openui"
+        },
+        {
+          "title": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. https://getdesign.md/design-md-pro Curated collection of DESIGN.md analysis by developer foc…",
+          "published": "",
+          "comments_url": "",
+          "repo": "VoltAgent/awesome-design-md",
+          "deepwiki": "https://deepwiki.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. https://magnitude.dev Magnitude Run powerful open models on the…",
+          "published": "",
+          "comments_url": "",
+          "repo": "magnitudedev/magnitude",
+          "deepwiki": "https://deepwiki.com/magnitudedev/magnitude"
+        },
+        {
+          "title": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "summary": "Local inference engine optimized for NVIDIA Blackwell https://basalt.jgulfo.com Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next , DeepSeek-V4.1-Flash , Qwen3.8-27B , Qwen4-35B-A3B , Qwen3.6-35B-A3B , Hy4-fl…",
+          "published": "",
+          "comments_url": "",
+          "repo": "jesdga95/basalt",
+          "deepwiki": "https://deepwiki.com/jesdga95/basalt"
+        },
+        {
+          "title": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "summary": "http://openworker.com OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks…",
+          "published": "",
+          "comments_url": "",
+          "repo": "andrewyng/openworker",
+          "deepwiki": "https://deepwiki.com/andrewyng/openworker"
+        },
+        {
+          "title": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. Run powerful AI on your own computer. Chat, code and work with images, locally…",
+          "published": "",
+          "comments_url": "",
+          "repo": "Niko1221/Strata",
+          "deepwiki": "https://deepwiki.com/Niko1221/Strata"
+        },
+        {
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. https://orca.dev Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский ·…",
+          "published": "",
+          "comments_url": "",
+          "repo": "stablyai/orca",
+          "deepwiki": "https://deepwiki.com/stablyai/orca"
+        },
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar https://omlx.ai oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from you…",
+          "published": "",
+          "comments_url": "",
+          "repo": "jundot/omlx",
+          "deepwiki": "https://deepwiki.com/jundot/omlx"
+        },
+        {
+          "title": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "summary": "Bitcoin Core integration/staging tree https://bitcoincore.org/en/download Bitcoin Core integration/staging tree https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/…",
+          "published": "",
+          "comments_url": "",
+          "repo": "bitcoin/bitcoin",
+          "deepwiki": "https://deepwiki.com/bitcoin/bitcoin"
+        },
+        {
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. https://infisical.com The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent a…",
+          "published": "",
+          "comments_url": "",
+          "repo": "Infisical/infisical",
+          "deepwiki": "https://deepwiki.com/Infisical/infisical"
+        },
+        {
+          "title": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "summary": "formal-math Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the…",
+          "published": "",
+          "comments_url": "",
+          "repo": "anthropics/formal-math",
+          "deepwiki": "https://deepwiki.com/anthropics/formal-math"
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor plugin specification and official plugins Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/pl…",
+          "published": "",
+          "comments_url": "",
+          "repo": "cursor/plugins",
+          "deepwiki": "https://deepwiki.com/cursor/plugins"
+        },
+        {
+          "title": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. https://wacrm.tech wacrm — open-source WhatsApp CRM Free, MIT-licensed, self-hosted CRM for…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ArnasDon/wacrm",
+          "deepwiki": "https://deepwiki.com/ArnasDon/wacrm"
+        },
+        {
+          "title": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. https://archify.si Turn any…",
+          "published": "",
+          "comments_url": "",
+          "repo": "tt-a1i/archify",
+          "deepwiki": "https://deepwiki.com/tt-a1i/archify"
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. /last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية |…",
+          "published": "",
+          "comments_url": "",
+          "repo": "mvanhorn/last30days-skill",
+          "deepwiki": "https://deepwiki.com/mvanhorn/last30days-skill"
+        },
+        {
+          "title": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "summary": "A guide on how to use the Figma MCP server https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important…",
+          "published": "",
+          "comments_url": "",
+          "repo": "figma/mcp-server-guide",
+          "deepwiki": "https://deepwiki.com/figma/mcp-server-guide"
+        },
+        {
+          "title": "Asymptote-Labs/agent-beacon",
+          "url": "https://github.com/Asymptote-Labs/agent-beacon",
+          "summary": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu https://beacon.sh Self‑improving memory for coding agents Website · Docs · Discord · Install · Commands ⭐ Help us reach…",
+          "published": "",
+          "comments_url": "",
+          "repo": "Asymptote-Labs/agent-beacon",
+          "deepwiki": "https://deepwiki.com/Asymptote-Labs/agent-beacon"
+        },
+        {
+          "title": "kunkundi/crossdesk",
+          "url": "https://github.com/kunkundi/crossdesk",
+          "summary": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 https://www.crossdesk.cn A lightweight, cross-platform remote desktop for computers, browsers, mobile devices, and term…",
+          "published": "",
+          "comments_url": "",
+          "repo": "kunkundi/crossdesk",
+          "deepwiki": "https://deepwiki.com/kunkundi/crossdesk"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "weekly-python",
+      "label": "Python · 周榜",
+      "badge": "AI / 后端",
+      "description": "",
+      "source_url": "https://mshibanami.github.io/GitHubTrendingRSS/weekly/python.xml",
+      "items": [
+        {
+          "title": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "summary": "http://openworker.com OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks…",
+          "published": "",
+          "comments_url": "",
+          "repo": "andrewyng/openworker",
+          "deepwiki": "https://deepwiki.com/andrewyng/openworker"
+        },
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar https://omlx.ai oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from you…",
+          "published": "",
+          "comments_url": "",
+          "repo": "jundot/omlx",
+          "deepwiki": "https://deepwiki.com/jundot/omlx"
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. /last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية |…",
+          "published": "",
+          "comments_url": "",
+          "repo": "mvanhorn/last30days-skill",
+          "deepwiki": "https://deepwiki.com/mvanhorn/last30days-skill"
+        },
+        {
+          "title": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "summary": "A guide on how to use the Figma MCP server https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important…",
+          "published": "",
+          "comments_url": "",
+          "repo": "figma/mcp-server-guide",
+          "deepwiki": "https://deepwiki.com/figma/mcp-server-guide"
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 https://autoclip.tv/ AutoClip Turn…",
+          "published": "",
+          "comments_url": "",
+          "repo": "zhouxiaoka/autoclip",
+          "deepwiki": "https://deepwiki.com/zhouxiaoka/autoclip"
+        },
+        {
+          "title": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "summary": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more https://heretic-project.org THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. H…",
+          "published": "",
+          "comments_url": "",
+          "repo": "p-e-w/heretic",
+          "deepwiki": "https://deepwiki.com/p-e-w/heretic"
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features • Quickstart • Noteboo…",
+          "published": "",
+          "comments_url": "",
+          "repo": "unslothai/unsloth",
+          "deepwiki": "https://deepwiki.com/unslothai/unsloth"
+        },
+        {
+          "title": "ayghri/i-have-adhd",
+          "url": "https://github.com/ayghri/i-have-adhd",
+          "summary": "A skill to stop your coding agent from burying the answer. ADHD-friendly output. ADHD-friendly outputs. No ADHD diagnosis needed! 🇬🇧 · 🇨🇳 · 🇪🇸 · 🇸🇦 · 🇫🇷 · 🇧🇷 · 🇷🇺 · 🇮🇩 · 🇩🇪 · 🇯🇵 · 🇮🇷 · 🇹🇷 · 🇻🇳 · 🇰🇷 · 🇹🇭 · 🇲🇲 Install Copy/paste into your CL…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ayghri/i-have-adhd",
+          "deepwiki": "https://deepwiki.com/ayghri/i-have-adhd"
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacke…",
+          "published": "",
+          "comments_url": "",
+          "repo": "BitterSecurity/Decepticon",
+          "deepwiki": "https://deepwiki.com/BitterSecurity/Decepticon"
+        },
+        {
+          "title": "udaysharmadev/Gravitas",
+          "url": "https://github.com/udaysharmadev/Gravitas",
+          "summary": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence. GRAVITAS Make AI coding agents more reliable. GRAVITAS is an open-source, model-agn…",
+          "published": "",
+          "comments_url": "",
+          "repo": "udaysharmadev/Gravitas",
+          "deepwiki": "https://deepwiki.com/udaysharmadev/Gravitas"
+        },
+        {
+          "title": "ManimCommunity/manim",
+          "url": "https://github.com/ManimCommunity/manim",
+          "summary": "A community-maintained Python framework for creating mathematical animations. https://www.manim.community An animation engine for explanatory math videos Manim is an animation engine for explanatory math videos. It's used to create precise…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ManimCommunity/manim",
+          "deepwiki": "https://deepwiki.com/ManimCommunity/manim"
+        },
+        {
+          "title": "astral-sh/ty",
+          "url": "https://github.com/astral-sh/ty",
+          "summary": "An extremely fast Python type checker and language server, written in Rust. https://docs.astral.sh/ty/ ty An extremely fast Python type checker and language server, written in Rust. Type checking the home-assistant project without caching.…",
+          "published": "",
+          "comments_url": "",
+          "repo": "astral-sh/ty",
+          "deepwiki": "https://deepwiki.com/astral-sh/ty"
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one icm-architect An agent skill that designs any process, idea, or problem into an IC…",
+          "published": "",
+          "comments_url": "",
+          "repo": "RinDig/icm-architect",
+          "deepwiki": "https://deepwiki.com/RinDig/icm-architect"
+        },
+        {
+          "title": "ethanplusai/sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. https://sellbird.ai…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ethanplusai/sellbird",
+          "deepwiki": "https://deepwiki.com/ethanplusai/sellbird"
+        },
+        {
+          "title": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify,…",
+          "published": "",
+          "comments_url": "",
+          "repo": "langbot-app/LangBot",
+          "deepwiki": "https://deepwiki.com/langbot-app/LangBot"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "weekly-go",
+      "label": "Go · 周榜",
+      "badge": "基建 / 网关",
+      "description": "",
+      "source_url": "https://mshibanami.github.io/GitHubTrendingRSS/weekly/go.xml",
+      "items": [
+        {
+          "title": "Asymptote-Labs/agent-beacon",
+          "url": "https://github.com/Asymptote-Labs/agent-beacon",
+          "summary": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu https://beacon.sh Self‑improving memory for coding agents Website · Docs · Discord · Install · Commands ⭐ Help us reach…",
+          "published": "",
+          "comments_url": "",
+          "repo": "Asymptote-Labs/agent-beacon",
+          "deepwiki": "https://deepwiki.com/Asymptote-Labs/agent-beacon"
+        },
+        {
+          "title": "FiloSottile/age",
+          "url": "https://github.com/FiloSottile/age",
+          "summary": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. https://age-encryption.org age is a simple, modern and secure file encryption tool, format, and Go libr…",
+          "published": "",
+          "comments_url": "",
+          "repo": "FiloSottile/age",
+          "deepwiki": "https://deepwiki.com/FiloSottile/age"
+        },
+        {
+          "title": "GopeedLab/gopeed",
+          "url": "https://github.com/GopeedLab/gopeed",
+          "summary": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. https://gopeed.com Official Website · Extension Store · Download English | 中文 | 日本語 | 正體中文 | Tiếng Việt 🚀…",
+          "published": "",
+          "comments_url": "",
+          "repo": "GopeedLab/gopeed",
+          "deepwiki": "https://deepwiki.com/GopeedLab/gopeed"
+        },
+        {
+          "title": "fluxcd/flux2",
+          "url": "https://github.com/fluxcd/flux2",
+          "summary": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. https://fluxcd.io Flux version 2 Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OC…",
+          "published": "",
+          "comments_url": "",
+          "repo": "fluxcd/flux2",
+          "deepwiki": "https://deepwiki.com/fluxcd/flux2"
+        },
+        {
+          "title": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "summary": "A curated list of awesome Go frameworks, libraries and software https://awesome-go.com Awesome Go We use the Golang Bridge community Slack for instant communication, follow the form here to join . Sponsorships: Special thanks to Awesome Go…",
+          "published": "",
+          "comments_url": "",
+          "repo": "avelino/awesome-go",
+          "deepwiki": "https://deepwiki.com/avelino/awesome-go"
+        },
+        {
+          "title": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-ag…",
+          "published": "",
+          "comments_url": "",
+          "repo": "BaaRai/ARTEX",
+          "deepwiki": "https://deepwiki.com/BaaRai/ARTEX"
+        },
+        {
+          "title": "traefik/traefik",
+          "url": "https://github.com/traefik/traefik",
+          "summary": "The Cloud Native Application Proxy https://traefik.io Traefik (pronounced traffic ) is a modern HTTP reverse proxy and load balancer that makes deploying microservices easy. Traefik integrates with your existing infrastructure components (…",
+          "published": "",
+          "comments_url": "",
+          "repo": "traefik/traefik",
+          "deepwiki": "https://deepwiki.com/traefik/traefik"
+        },
+        {
+          "title": "istio/istio",
+          "url": "https://github.com/istio/istio",
+          "summary": "Connect, secure, control, and observe services. https://istio.io Istio Istio is an open source service mesh that layers transparently onto existing distributed applications. Istio’s powerful features provide a uniform and more efficient wa…",
+          "published": "",
+          "comments_url": "",
+          "repo": "istio/istio",
+          "deepwiki": "https://deepwiki.com/istio/istio"
+        },
+        {
+          "title": "tailscale/tailcat",
+          "url": "https://github.com/tailscale/tailcat",
+          "summary": "like netcat, but over Tailscale's data plane, without Tailscale's control plane https://tailscale.com/tailcat \"Tailscale without Tailscale, by Tailscale\" Tailcat Tailcat is a remix of Tailscale open source pieces to act like netcat , but o…",
+          "published": "",
+          "comments_url": "",
+          "repo": "tailscale/tailcat",
+          "deepwiki": "https://deepwiki.com/tailscale/tailcat"
+        },
+        {
+          "title": "Armur-Ai/Pentest-Swarm-AI",
+          "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+          "summary": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI…",
+          "published": "",
+          "comments_url": "",
+          "repo": "Armur-Ai/Pentest-Swarm-AI",
+          "deepwiki": "https://deepwiki.com/Armur-Ai/Pentest-Swarm-AI"
+        },
+        {
+          "title": "microsoft/TypeScript",
+          "url": "https://github.com/microsoft/TypeScript",
+          "summary": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output. https://www.typescriptlang.org TypeScript TypeScript is a language for application-scale JavaScript. TypeScript adds optional types to JavaScript that support…",
+          "published": "",
+          "comments_url": "",
+          "repo": "microsoft/TypeScript",
+          "deepwiki": "https://deepwiki.com/microsoft/TypeScript"
+        },
+        {
+          "title": "k3s-io/k3s",
+          "url": "https://github.com/k3s-io/k3s",
+          "summary": "Lightweight Kubernetes https://k3s.io K3s - Lightweight Kubernetes Lightweight Kubernetes. Production ready, easy to install, half the memory, all in a binary less than 100 MB. Great for: Edge IoT CI Development ARM Embedding k8s Situation…",
+          "published": "",
+          "comments_url": "",
+          "repo": "k3s-io/k3s",
+          "deepwiki": "https://deepwiki.com/k3s-io/k3s"
+        },
+        {
+          "title": "derailed/k9s",
+          "url": "https://github.com/derailed/k9s",
+          "summary": "🐶 Kubernetes CLI To Manage Your Clusters In Style! https://k9scli.io K9s - Kubernetes CLI To Manage Your Clusters In Style! K9s provides a terminal UI to interact with your Kubernetes clusters. The aim of this project is to make it easier…",
+          "published": "",
+          "comments_url": "",
+          "repo": "derailed/k9s",
+          "deepwiki": "https://deepwiki.com/derailed/k9s"
+        },
+        {
+          "title": "cockroachdb/cockroach",
+          "url": "https://github.com/cockroachdb/cockroach",
+          "summary": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. https://www.cockroachlabs.com CockroachDB is a cloud-native distributed SQL database designed to bu…",
+          "published": "",
+          "comments_url": "",
+          "repo": "cockroachdb/cockroach",
+          "deepwiki": "https://deepwiki.com/cockroachdb/cockroach"
+        },
+        {
+          "title": "netdata/netdata",
+          "url": "https://github.com/netdata/netdata",
+          "summary": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations https://www.net…",
+          "published": "",
+          "comments_url": "",
+          "repo": "netdata/netdata",
+          "deepwiki": "https://deepwiki.com/netdata/netdata"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "weekly-rust",
+      "label": "Rust · 周榜",
+      "badge": "系统 / 工具",
+      "description": "",
+      "source_url": "https://mshibanami.github.io/GitHubTrendingRSS/weekly/rust.xml",
+      "items": [
+        {
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. https://magnitude.dev Magnitude Run powerful open models on the…",
+          "published": "",
+          "comments_url": "",
+          "repo": "magnitudedev/magnitude",
+          "deepwiki": "https://deepwiki.com/magnitudedev/magnitude"
+        },
+        {
+          "title": "grapedjuice/ytm-rs",
+          "url": "https://github.com/grapedjuice/ytm-rs",
+          "summary": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. https://grapedjuice.github.io/ytm-rs/ ytm-rs YouTube Music in a fast, native desktop app. Built in Rust with…",
+          "published": "",
+          "comments_url": "",
+          "repo": "grapedjuice/ytm-rs",
+          "deepwiki": "https://deepwiki.com/grapedjuice/ytm-rs"
+        },
+        {
+          "title": "GeorgeXie2333/usque-app",
+          "url": "https://github.com/GeorgeXie2333/usque-app",
+          "summary": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. https://github.com/GeorgeXie2333/usque-app/wiki English · 简体中文 · 繁體中文 · 日本語…",
+          "published": "",
+          "comments_url": "",
+          "repo": "GeorgeXie2333/usque-app",
+          "deepwiki": "https://deepwiki.com/GeorgeXie2333/usque-app"
+        },
+        {
+          "title": "trycua/cua",
+          "url": "https://github.com/trycua/cua",
+          "summary": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. https://cua.ai Combine your existing computers into one supercomputer. Cua Spaces: your computers, shared by…",
+          "published": "",
+          "comments_url": "",
+          "repo": "trycua/cua",
+          "deepwiki": "https://deepwiki.com/trycua/cua"
+        },
+        {
+          "title": "macro-inc/macro",
+          "url": "https://github.com/macro-inc/macro",
+          "summary": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory. https://macro.com Website Sign up Book a demo Contribute Hiring Macro is the all-in-one workspace for you a…",
+          "published": "",
+          "comments_url": "",
+          "repo": "macro-inc/macro",
+          "deepwiki": "https://deepwiki.com/macro-inc/macro"
+        },
+        {
+          "title": "rustdesk/rustdesk",
+          "url": "https://github.com/rustdesk/rustdesk",
+          "summary": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. https://rustdesk.com Build • Docker • Structure • Screenshots [ Українська ] | [ česky ] | [ 中文 ] | [ Magyar ] | [ Español ] | [ فارسی ]…",
+          "published": "",
+          "comments_url": "",
+          "repo": "rustdesk/rustdesk",
+          "deepwiki": "https://deepwiki.com/rustdesk/rustdesk"
+        },
+        {
+          "title": "LootJunkieAzza/NVForever",
+          "url": "https://github.com/LootJunkieAzza/NVForever",
+          "summary": "NVForever Rebuilt New Vegas Game Engine in Rust http://nv-forever.com NVForever An open-source, clean-room reimplementation of the Fallout: New Vegas engine, in the spirit of OpenMW. It runs on the data files of your own copy of the game;…",
+          "published": "",
+          "comments_url": "",
+          "repo": "LootJunkieAzza/NVForever",
+          "deepwiki": "https://deepwiki.com/LootJunkieAzza/NVForever"
+        },
+        {
+          "title": "lbjlaq/Antigravity-Manager",
+          "url": "https://github.com/lbjlaq/Antigravity-Manager",
+          "summary": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。 https://lbjlaq.github.io/Antigravity-…",
+          "published": "",
+          "comments_url": "",
+          "repo": "lbjlaq/Antigravity-Manager",
+          "deepwiki": "https://deepwiki.com/lbjlaq/Antigravity-Manager"
+        },
+        {
+          "title": "aimod-cc/Agent2API",
+          "url": "https://github.com/aimod-cc/Agent2API",
+          "summary": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地…",
+          "published": "",
+          "comments_url": "",
+          "repo": "aimod-cc/Agent2API",
+          "deepwiki": "https://deepwiki.com/aimod-cc/Agent2API"
+        },
+        {
+          "title": "EpicGames/lore",
+          "url": "https://github.com/EpicGames/lore",
+          "summary": "Lore is a next-generation, open source version control system https://lore.org Lore Next-generation open source version control Download Lore · Quickstart · Read the docs · Join the conversation Table of contents About Lore Get started wit…",
+          "published": "",
+          "comments_url": "",
+          "repo": "EpicGames/lore",
+          "deepwiki": "https://deepwiki.com/EpicGames/lore"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "weekly-ts",
+      "label": "TypeScript · 周榜",
+      "badge": "Agent / 全栈",
+      "description": "",
+      "source_url": "https://mshibanami.github.io/GitHubTrendingRSS/weekly/typescript.xml",
+      "items": [
+        {
+          "title": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "summary": "The Open Standard for Generative UI https://www.openui.com OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnost…",
+          "published": "",
+          "comments_url": "",
+          "repo": "thesysdev/openui",
+          "deepwiki": "https://deepwiki.com/thesysdev/openui"
+        },
+        {
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. https://orca.dev Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский ·…",
+          "published": "",
+          "comments_url": "",
+          "repo": "stablyai/orca",
+          "deepwiki": "https://deepwiki.com/stablyai/orca"
+        },
+        {
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. https://infisical.com The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent a…",
+          "published": "",
+          "comments_url": "",
+          "repo": "Infisical/infisical",
+          "deepwiki": "https://deepwiki.com/Infisical/infisical"
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor plugin specification and official plugins Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/pl…",
+          "published": "",
+          "comments_url": "",
+          "repo": "cursor/plugins",
+          "deepwiki": "https://deepwiki.com/cursor/plugins"
+        },
+        {
+          "title": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. https://wacrm.tech wacrm — open-source WhatsApp CRM Free, MIT-licensed, self-hosted CRM for…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ArnasDon/wacrm",
+          "deepwiki": "https://deepwiki.com/ArnasDon/wacrm"
+        },
+        {
+          "title": "WhiteTowerAI/ohmygame",
+          "url": "https://github.com/WhiteTowerAI/ohmygame",
+          "summary": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key. https://ohmygame.ai/ The open-source studio for making games with AI.…",
+          "published": "",
+          "comments_url": "",
+          "repo": "WhiteTowerAI/ohmygame",
+          "deepwiki": "https://deepwiki.com/WhiteTowerAI/ohmygame"
+        },
+        {
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "summary": "Chrome DevTools for coding agents https://developer.chrome.com/docs/devtools/agents Chrome DevTools for agents Chrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) contr…",
+          "published": "",
+          "comments_url": "",
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "deepwiki": "https://deepwiki.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "title": "google-labs-code/design.md",
+          "url": "https://github.com/google-labs-code/design.md",
+          "summary": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. https://stitch.withgoogle.com/docs/design-md/specification DESIGN.md A format speci…",
+          "published": "",
+          "comments_url": "",
+          "repo": "google-labs-code/design.md",
+          "deepwiki": "https://deepwiki.com/google-labs-code/design.md"
+        },
+        {
+          "title": "BytePioneer-AI/codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "summary": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。 https://chost.dev English · 简体中文 · 한국어 Codex-grade i…",
+          "published": "",
+          "comments_url": "",
+          "repo": "BytePioneer-AI/codex-host",
+          "deepwiki": "https://deepwiki.com/BytePioneer-AI/codex-host"
+        },
+        {
+          "title": "croffasia/itsaplan",
+          "url": "https://github.com/croffasia/itsaplan",
+          "summary": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products. https://itsaplan.dev/ The open-source Linear alternative where AI…",
+          "published": "",
+          "comments_url": "",
+          "repo": "croffasia/itsaplan",
+          "deepwiki": "https://deepwiki.com/croffasia/itsaplan"
+        },
+        {
+          "title": "iptv-org/iptv",
+          "url": "https://github.com/iptv-org/iptv",
+          "summary": "Collection of publicly available IPTV channels from all over the world https://iptv-org.github.io IPTV Collection of publicly available IPTV (Internet Protocol television) channels from all over the world. Table of contents 🚀 How to use? 📺…",
+          "published": "",
+          "comments_url": "",
+          "repo": "iptv-org/iptv",
+          "deepwiki": "https://deepwiki.com/iptv-org/iptv"
+        },
+        {
+          "title": "tianma-if/edgeever",
+          "url": "https://github.com/tianma-if/edgeever",
+          "summary": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. https://edgeever.org EdgeEver AI-native note-tak…",
+          "published": "",
+          "comments_url": "",
+          "repo": "tianma-if/edgeever",
+          "deepwiki": "https://deepwiki.com/tianma-if/edgeever"
+        },
+        {
+          "title": "lucasmarkes/hairline",
+          "url": "https://github.com/lucasmarkes/hairline",
+          "summary": "Isometric line figures that answer the pointer. For React and for anything with a DOM. https://hairline.lucasmarkes.com hairline Thirty-three isometric line figures that answer the pointer. For React and for anything with a DOM. Live, with…",
+          "published": "",
+          "comments_url": "",
+          "repo": "lucasmarkes/hairline",
+          "deepwiki": "https://deepwiki.com/lucasmarkes/hairline"
+        },
+        {
+          "title": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. https://locallyuncensored.com Locally Uncensor…",
+          "published": "",
+          "comments_url": "",
+          "repo": "PurpleDoubleD/locally-uncensored",
+          "deepwiki": "https://deepwiki.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "title": "fluxerapp/fluxer",
+          "url": "https://github.com/fluxerapp/fluxer",
+          "summary": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities. https://fluxer.com Fluxer Important Bug reports and feature requests have moved to feedback.fluxer.com . Sign in with your Fluxer accoun…",
+          "published": "",
+          "comments_url": "",
+          "repo": "fluxerapp/fluxer",
+          "deepwiki": "https://deepwiki.com/fluxerapp/fluxer"
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "community": [
+    {
+      "id": "hn-github",
+      "label": "HN 高赞 GitHub (100+)",
+      "badge": "",
+      "description": "经过 Hacker News 社区实战讨论与排雷的热门 GitHub 仓库",
+      "source_url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&restrictSearchableAttributes=url&query=github.com&numericFilters=points>100&hitsPerPage=15",
+      "items": [
+        {
+          "title": "Run iOS 27 as an App on Android",
+          "url": "https://github.com/tiann/iDroid",
+          "summary": "HN 309 赞 · 114 条评论",
+          "published": "2026-12-10",
+          "comments_url": "https://news.ycombinator.com/item?id=50833569",
+          "repo": "tiann/iDroid",
+          "deepwiki": "https://deepwiki.com/tiann/iDroid"
+        },
+        {
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "summary": "HN 240 赞 · 136 条评论",
+          "published": "2026-12-10",
+          "comments_url": "https://news.ycombinator.com/item?id=50832741",
+          "repo": "facebookresearch/universal-brain",
+          "deepwiki": "https://deepwiki.com/facebookresearch/universal-brain"
+        },
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "summary": "HN 763 赞 · 212 条评论",
+          "published": "2026-12-09",
+          "comments_url": "https://news.ycombinator.com/item?id=50818064",
+          "repo": "google/anneal",
+          "deepwiki": "https://deepwiki.com/google/anneal"
+        },
+        {
+          "title": "Copilot Fusion",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "summary": "HN 224 赞 · 128 条评论",
+          "published": "2026-12-08",
+          "comments_url": "https://news.ycombinator.com/item?id=50811663",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "FreeCAD 26.3 released, moving to three releases a year",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+          "summary": "HN 346 赞 · 226 条评论",
+          "published": "2026-12-07",
+          "comments_url": "https://news.ycombinator.com/item?id=50790663",
+          "repo": "FreeCAD/FreeCAD",
+          "deepwiki": "https://deepwiki.com/FreeCAD/FreeCAD"
+        },
+        {
+          "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+          "url": "https://github.com/matu6968/open-mt7601u-fw",
+          "summary": "HN 243 赞 · 84 条评论",
+          "published": "2026-12-06",
+          "comments_url": "https://news.ycombinator.com/item?id=50788025",
+          "repo": "matu6968/open-mt7601u-fw",
+          "deepwiki": "https://deepwiki.com/matu6968/open-mt7601u-fw"
+        },
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "summary": "HN 1150 赞 · 367 条评论",
+          "published": "2026-12-06",
+          "comments_url": "https://news.ycombinator.com/item?id=50783703",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "summary": "HN 435 赞 · 176 条评论",
+          "published": "2026-12-06",
+          "comments_url": "https://news.ycombinator.com/item?id=50781297",
+          "repo": "openssh/openssh-portable",
+          "deepwiki": "https://deepwiki.com/openssh/openssh-portable"
+        },
+        {
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "url": "https://github.com/ActionRetro/nugget-linux",
+          "summary": "HN 189 赞 · 55 条评论",
+          "published": "2026-12-06",
+          "comments_url": "https://news.ycombinator.com/item?id=50779630",
+          "repo": "ActionRetro/nugget-linux",
+          "deepwiki": "https://deepwiki.com/ActionRetro/nugget-linux"
+        },
+        {
+          "title": "Windows Subsystem for macOS",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "summary": "HN 151 赞 · 85 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50778583",
+          "repo": "mxhm11cr/WSM",
+          "deepwiki": "https://deepwiki.com/mxhm11cr/WSM"
+        },
+        {
+          "title": "Why not rewrite ESLint in Rust?",
+          "url": "https://github.com/eslint/eslint/discussions/21626",
+          "summary": "HN 271 赞 · 276 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50773224",
+          "repo": "eslint/eslint",
+          "deepwiki": "https://deepwiki.com/eslint/eslint"
+        },
+        {
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "summary": "HN 140 赞 · 60 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50773105",
+          "repo": "openai/mcpfs",
+          "deepwiki": "https://deepwiki.com/openai/mcpfs"
+        },
+        {
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "summary": "HN 636 赞 · 344 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50772977",
+          "repo": "openssh/openssh-portable",
+          "deepwiki": "https://deepwiki.com/openssh/openssh-portable"
+        },
+        {
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "summary": "HN 266 赞 · 162 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50769342",
+          "repo": "openai/math",
+          "deepwiki": "https://deepwiki.com/openai/math"
+        },
+        {
+          "title": "C64 3D first person game written in assembly by an LLM",
+          "url": "https://github.com/needlestack/lest-c64",
+          "summary": "HN 130 赞 · 56 条评论",
+          "published": "2026-12-04",
+          "comments_url": "https://news.ycombinator.com/item?id=50765708",
+          "repo": "needlestack/lest-c64",
+          "deepwiki": "https://deepwiki.com/needlestack/lest-c64"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "show-hn",
+      "label": "Show HN 精选 (50+)",
+      "badge": "",
+      "description": "新项目孵化地，评论区常有同类竞品对比",
+      "source_url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points>50&hitsPerPage=15",
+      "items": [
+        {
+          "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+          "url": "https://superspl.at/scene/5a0f9818",
+          "summary": "HN 194 赞 · 33 条评论",
+          "published": "2026-12-08",
+          "comments_url": "https://news.ycombinator.com/item?id=50807506",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "url": "https://github.com/riseandignite/minimail",
+          "summary": "HN 53 赞 · 34 条评论",
+          "published": "2026-12-08",
+          "comments_url": "https://news.ycombinator.com/item?id=50807502",
+          "repo": "riseandignite/minimail",
+          "deepwiki": "https://deepwiki.com/riseandignite/minimail"
+        },
+        {
+          "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+          "url": "https://postbirdapp.com/",
+          "summary": "HN 82 赞 · 22 条评论",
+          "published": "2026-12-08",
+          "comments_url": "https://news.ycombinator.com/item?id=50803342",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+          "url": "https://getfrostbyte.dev/?via=hn",
+          "summary": "HN 56 赞 · 38 条评论",
+          "published": "2026-12-07",
+          "comments_url": "https://news.ycombinator.com/item?id=50802246",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+          "url": "https://defyallchallenges.com/",
+          "summary": "HN 542 赞 · 110 条评论",
+          "published": "2026-12-07",
+          "comments_url": "https://news.ycombinator.com/item?id=50799160",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: A map of where your savings would last a lifetime",
+          "url": "https://wheretoretire.app",
+          "summary": "HN 127 赞 · 101 条评论",
+          "published": "2026-12-07",
+          "comments_url": "https://news.ycombinator.com/item?id=50798894",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: Low-Poly Version of Helsinki",
+          "url": "https://helsinki.catjam.fi/",
+          "summary": "HN 153 赞 · 49 条评论",
+          "published": "2026-12-07",
+          "comments_url": "https://news.ycombinator.com/item?id=50792969",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: German Enigma Machine Walkthrough",
+          "url": "https://raemond.com/enigma/",
+          "summary": "HN 175 赞 · 20 条评论",
+          "published": "2026-12-06",
+          "comments_url": "https://news.ycombinator.com/item?id=50788058",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+          "url": "https://news.ycombinator.com/item?id=50782864",
+          "summary": "HN 99 赞 · 33 条评论",
+          "published": "2026-12-06",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+          "url": "https://github.com/olegantonyan/discfw",
+          "summary": "HN 58 赞 · 27 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50777569",
+          "repo": "olegantonyan/discfw",
+          "deepwiki": "https://deepwiki.com/olegantonyan/discfw"
+        },
+        {
+          "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+          "url": "https://github.com/gfire-sigs/gvx",
+          "summary": "HN 76 赞 · 16 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50774390",
+          "repo": "gfire-sigs/gvx",
+          "deepwiki": "https://deepwiki.com/gfire-sigs/gvx"
+        },
+        {
+          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+          "url": "https://github.com/microtun/microtun-boot",
+          "summary": "HN 98 赞 · 31 条评论",
+          "published": "2026-12-05",
+          "comments_url": "https://news.ycombinator.com/item?id=50772972",
+          "repo": "microtun/microtun-boot",
+          "deepwiki": "https://deepwiki.com/microtun/microtun-boot"
+        },
+        {
+          "title": "Show HN: Plastic disk force chain simulator",
+          "url": "https://forcechains.jkool.dev/",
+          "summary": "HN 58 赞 · 21 条评论",
+          "published": "2026-12-04",
+          "comments_url": "https://news.ycombinator.com/item?id=50765469",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "summary": "HN 351 赞 · 174 条评论",
+          "published": "2026-12-04",
+          "comments_url": "https://news.ycombinator.com/item?id=50762625",
+          "repo": "weavon/weavon",
+          "deepwiki": "https://deepwiki.com/weavon/weavon"
+        },
+        {
+          "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+          "url": "https://arktype.io/docs/blog/3.0",
+          "summary": "HN 52 赞 · 15 条评论",
+          "published": "2026-12-03",
+          "comments_url": "https://news.ycombinator.com/item?id=50749041",
+          "repo": "",
+          "deepwiki": ""
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "lobsters",
+      "label": "Lobste.rs 工程热议",
+      "badge": "",
+      "description": "偏硬核软件工程与基础设施的高信噪比社区",
+      "source_url": "https://lobste.rs/rss",
+      "items": [
+        {
+          "title": "Proofs for free",
+          "url": "https://elm-lang.org/news/proofs-for-free",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/rdrc21/proofs_for_free",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+          "url": "https://neovim.io/news/release-0.13/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "This Month in Redox - November 2026",
+          "url": "https://www.redox-os.org/news/this-month-261130/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/ojdbod/this_month_redox_november_2026",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "What is your personal infosec setup?",
+          "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+          "summary": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Lobsters NYC Meetup on the 11th of December",
+          "url": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+          "summary": "At 7PM, we will: Hudson Eats on floor 2 of Brookfield Place at 230 Vesey St, New York, NY 10282. It’s a block west of One World Trade Center. If you'll be there earlier or have an idea where to be later in the evening, be sure to write/com…",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Why UUIDs won't protect your secrets",
+          "url": "https://alexsci.com/blog/uuids-and-idor/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Building a home wifi router",
+          "url": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/jp9nh6/building_home_wifi_router",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+          "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Managing Ubuntu desktops",
+          "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Systems & Specs",
+          "url": "https://people.csail.mit.edu/rachit/post/specs/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/fsmvdh/systems_specs",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Made by humans, for humans",
+          "url": "https://idlip.in/log/made-by-humans/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/wymcc8/made_by_humans_for_humans",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Making rustc faster with TPDE",
+          "url": "https://technop.org/blog/tpde/",
+          "summary": "Comments",
+          "published": "2026-12-08",
+          "comments_url": "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "What type of UUID should I use? (2025)",
+          "url": "https://owl.billpg.com/what-type-of-uuid-should-i-use/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Solving the k8s-1m Problem",
+          "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+          "summary": "Comments",
+          "published": "2026-12-09",
+          "comments_url": "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "GPUI Has Its Own Repository",
+          "url": "https://zed.dev/blog/gpui-own-repository",
+          "summary": "Comments",
+          "published": "2026-12-10",
+          "comments_url": "https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository",
+          "repo": "",
+          "deepwiki": ""
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "radar": [
+    {
+      "id": "hot-new-ai",
+      "label": "近期爆火 · AI Agent & Coding 工具",
+      "description": "近 30 天新建且已获得 300+ Star，兼具新鲜度与初步验证",
+      "query": "(agent OR coding OR mcp OR sandbox OR llm) created:>2026-11-10 stars:>=300",
+      "items": [
+        {
+          "repo": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "deepwiki": "https://deepwiki.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 16593,
+          "language": "Rust",
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf"
+          ],
+          "created_at": "2026-12-02",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "erkamyaman/rust-anything",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "deepwiki": "https://deepwiki.com/erkamyaman/rust-anything",
+          "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+          "stars": 15800,
+          "language": "Rust",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "cli",
+            "code-migration",
+            "codex"
+          ],
+          "created_at": "2026-11-16",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "larpcity/larp",
+          "url": "https://github.com/larpcity/larp",
+          "deepwiki": "https://deepwiki.com/larpcity/larp",
+          "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "stars": 15004,
+          "language": "HLSL",
+          "topics": [],
+          "created_at": "2026-12-05",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "deepwiki": "https://deepwiki.com/microsoft/FreeHand",
+          "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+          "stars": 9530,
+          "language": "Python",
+          "topics": [
+            "agent-harness",
+            "agentopt",
+            "ai-agents",
+            "cli",
+            "coding-agent"
+          ],
+          "created_at": "2026-11-17",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "deepwiki": "https://deepwiki.com/EL4CTEO/fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+          "stars": 7191,
+          "language": "Rust",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "claude-code-plugin",
+            "codex"
+          ],
+          "created_at": "2026-11-21",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "nexu-io/opengame",
+          "url": "https://github.com/nexu-io/opengame",
+          "deepwiki": "https://deepwiki.com/nexu-io/opengame",
+          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+          "stars": 6552,
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-game-generator",
+            "claude-code",
+            "codex"
+          ],
+          "created_at": "2026-11-25",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "DeadInternetStudios/100x-engineer-skill",
+          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+          "deepwiki": "https://deepwiki.com/DeadInternetStudios/100x-engineer-skill",
+          "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+          "stars": 5957,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "cursor"
+          ],
+          "created_at": "2026-11-23",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "INK-Q/agy-fast",
+          "url": "https://github.com/INK-Q/agy-fast",
+          "deepwiki": "https://deepwiki.com/INK-Q/agy-fast",
+          "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+          "stars": 5188,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "ai-coding",
+            "antigravity",
+            "antigravity-cli",
+            "antigravity-ide"
+          ],
+          "created_at": "2026-11-19",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "gary23w/f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "deepwiki": "https://deepwiki.com/gary23w/f-ck_data_brokers",
+          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "stars": 5159,
+          "language": "Python",
+          "topics": [
+            "ccpa",
+            "cli",
+            "data-brokers",
+            "data-deletion",
+            "gdpr"
+          ],
+          "created_at": "2026-11-26",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "pierridotite/mobile-agent-testers",
+          "url": "https://github.com/pierridotite/mobile-agent-testers",
+          "deepwiki": "https://deepwiki.com/pierridotite/mobile-agent-testers",
+          "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+          "stars": 4252,
+          "language": "Python",
+          "topics": [
+            "accessibility-testing",
+            "ai-agents",
+            "ai-testing",
+            "android",
+            "android-emulator"
+          ],
+          "created_at": "2026-11-16",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "xikhar/papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "deepwiki": "https://deepwiki.com/xikhar/papercraft",
+          "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+          "stars": 4184,
+          "language": "JavaScript",
+          "topics": [],
+          "created_at": "2026-11-21",
+          "pushed_at": "2026-11-28"
+        },
+        {
+          "repo": "opensetlabs/openset-llm",
+          "url": "https://github.com/opensetlabs/openset-llm",
+          "deepwiki": "https://deepwiki.com/opensetlabs/openset-llm",
+          "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+          "stars": 3631,
+          "language": "Python",
+          "topics": [
+            "ai",
+            "avx512",
+            "cpu-inference",
+            "edge-ai",
+            "gguf"
+          ],
+          "created_at": "2026-11-13",
+          "pushed_at": "2026-12-09"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "sandbox-infra",
+      "label": "沙箱与隔离执行（蒸馏 / Agent 环境）",
+      "description": "适合代码执行、教师模型蒸馏与安全隔离的活跃仓库",
+      "query": "sandbox in:name,description agent pushed:>2026-10-11 stars:>=200",
+      "items": [
+        {
+          "repo": "codewhale-hq/Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale",
+          "deepwiki": "https://deepwiki.com/codewhale-hq/Codewhale",
+          "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+          "stars": 41233,
+          "language": "Rust",
+          "topics": [
+            "agent-client-protocol",
+            "agent-orchestration",
+            "ai-agent",
+            "ai-coding",
+            "cli"
+          ],
+          "created_at": "2026-01-19",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "deepwiki": "https://deepwiki.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "stars": 35633,
+          "language": "JavaScript",
+          "topics": [
+            "antigravity",
+            "claude",
+            "claude-code",
+            "claude-code-hooks",
+            "claude-code-plugins"
+          ],
+          "created_at": "2026-02-23",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "url": "https://github.com/ComposioHQ/composio",
+          "deepwiki": "https://deepwiki.com/ComposioHQ/composio",
+          "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
+          "stars": 31542,
+          "language": "TypeScript",
+          "topics": [
+            "agentic-ai",
+            "agents",
+            "ai",
+            "ai-agents",
+            "aiagents"
+          ],
+          "created_at": "2024-02-23",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "wasmerio/wasmer",
+          "url": "https://github.com/wasmerio/wasmer",
+          "deepwiki": "https://deepwiki.com/wasmerio/wasmer",
+          "description": "🚀 Fast and lightweight sandboxes for your apps and AI agents",
+          "stars": 21284,
+          "language": "Rust",
+          "topics": [
+            "emscripten",
+            "linux",
+            "macos",
+            "rust",
+            "wasi"
+          ],
+          "created_at": "2018-10-11",
+          "pushed_at": "2026-12-04"
+        },
+        {
+          "repo": "opensandbox-group/OpenSandbox",
+          "url": "https://github.com/opensandbox-group/OpenSandbox",
+          "deepwiki": "https://deepwiki.com/opensandbox-group/OpenSandbox",
+          "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+          "stars": 18308,
+          "language": "Go",
+          "topics": [
+            "aaif",
+            "ai",
+            "ai-agent",
+            "ai-infra",
+            "kubernetes"
+          ],
+          "created_at": "2025-12-17",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "TencentCloud/CubeSandbox",
+          "url": "https://github.com/TencentCloud/CubeSandbox",
+          "deepwiki": "https://deepwiki.com/TencentCloud/CubeSandbox",
+          "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+          "stars": 13601,
+          "language": "Go",
+          "topics": [
+            "agents",
+            "container",
+            "sandbox"
+          ],
+          "created_at": "2026-04-10",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "omnigent-ai/omnigent",
+          "url": "https://github.com/omnigent-ai/omnigent",
+          "deepwiki": "https://deepwiki.com/omnigent-ai/omnigent",
+          "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+          "stars": 11739,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "agent-governance",
+            "agent-orchestration",
+            "agents",
+            "ai"
+          ],
+          "created_at": "2026-06-11",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "databendlabs/databend",
+          "url": "https://github.com/databendlabs/databend",
+          "deepwiki": "https://deepwiki.com/databendlabs/databend",
+          "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
+          "stars": 9522,
+          "language": "Rust",
+          "topics": [
+            "ai",
+            "bigdata",
+            "cloud-native",
+            "database",
+            "elasticsearch"
+          ],
+          "created_at": "2020-10-10",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "mattpocock/sandcastle",
+          "url": "https://github.com/mattpocock/sandcastle",
+          "deepwiki": "https://deepwiki.com/mattpocock/sandcastle",
+          "description": "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()",
+          "stars": 9488,
+          "language": "TypeScript",
+          "topics": [],
+          "created_at": "2026-03-17",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "withastro/flue",
+          "url": "https://github.com/withastro/flue",
+          "deepwiki": "https://deepwiki.com/withastro/flue",
+          "description": "The sandbox agent framework.",
+          "stars": 8734,
+          "language": "TypeScript",
+          "topics": [],
+          "created_at": "2026-02-07",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "GetStream/Agents",
+          "url": "https://github.com/GetStream/Agents",
+          "deepwiki": "https://deepwiki.com/GetStream/Agents",
+          "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+          "stars": 8239,
+          "language": "Go",
+          "topics": [
+            "agentic-ai",
+            "agents",
+            "ai",
+            "ai-agents",
+            "realtime"
+          ],
+          "created_at": "2025-08-11",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "steel-dev/steel-browser",
+          "url": "https://github.com/steel-dev/steel-browser",
+          "deepwiki": "https://deepwiki.com/steel-dev/steel-browser",
+          "description": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.",
+          "stars": 8083,
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "ai-tools",
+            "browser-automation",
+            "browser-use"
+          ],
+          "created_at": "2024-11-01",
+          "pushed_at": "2026-12-10"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "api-gateway",
+      "label": "AI API 网关、路由与计费管理",
+      "description": "统一多模型接口、熔断降级、限流与额度管理的活跃仓库",
+      "query": "llm gateway in:name,description pushed:>2026-10-11 stars:>=300",
+      "items": [
+        {
+          "repo": "BerriAI/litellm",
+          "url": "https://github.com/BerriAI/litellm",
+          "deepwiki": "https://deepwiki.com/BerriAI/litellm",
+          "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "stars": 64888,
+          "language": "Python",
+          "topics": [
+            "ai-gateway",
+            "anthropic",
+            "azure-openai",
+            "bedrock",
+            "gateway"
+          ],
+          "created_at": "2023-07-27",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "QuantumNous/new-api",
+          "url": "https://github.com/QuantumNous/new-api",
+          "deepwiki": "https://deepwiki.com/QuantumNous/new-api",
+          "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+          "stars": 53294,
+          "language": "Go",
+          "topics": [
+            "ai-gateway",
+            "api-management",
+            "claude",
+            "deepseek",
+            "gemini"
+          ],
+          "created_at": "2023-11-10",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "casdoor/casdoor",
+          "url": "https://github.com/casdoor/casdoor",
+          "deepwiki": "https://deepwiki.com/casdoor/casdoor",
+          "description": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
+          "stars": 15066,
+          "language": "Go",
+          "topics": [
+            "agent",
+            "agentic-ai",
+            "agi",
+            "ai-gateway",
+            "auth"
+          ],
+          "created_at": "2020-10-22",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "Portkey-AI/gateway",
+          "url": "https://github.com/Portkey-AI/gateway",
+          "deepwiki": "https://deepwiki.com/Portkey-AI/gateway",
+          "description": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
+          "stars": 13500,
+          "language": "TypeScript",
+          "topics": [
+            "ai-gateway",
+            "gateway",
+            "generative-ai",
+            "hacktoberfest",
+            "langchain"
+          ],
+          "created_at": "2023-08-23",
+          "pushed_at": "2026-11-20"
+        },
+        {
+          "repo": "maximhq/bifrost",
+          "url": "https://github.com/maximhq/bifrost",
+          "deepwiki": "https://deepwiki.com/maximhq/bifrost",
+          "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
+          "stars": 10333,
+          "language": "Go",
+          "topics": [
+            "agent-gateway",
+            "ai-gateway",
+            "ai-governance",
+            "api-gateway",
+            "claude-code"
+          ],
+          "created_at": "2025-03-19",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "mnfst/llm-gateway",
+          "url": "https://github.com/mnfst/llm-gateway",
+          "deepwiki": "https://deepwiki.com/mnfst/llm-gateway",
+          "description": "Open Source LLM Gateway 🦚",
+          "stars": 7699,
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-",
+            "ai-sdk",
+            "anthropic",
+            "byok"
+          ],
+          "created_at": "2022-09-27",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "looplj/axonhub",
+          "url": "https://github.com/looplj/axonhub",
+          "deepwiki": "https://deepwiki.com/looplj/axonhub",
+          "description": "⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.",
+          "stars": 5538,
+          "language": "Go",
+          "topics": [
+            "agent",
+            "agents",
+            "ai",
+            "anthropic",
+            "anthropic-api"
+          ],
+          "created_at": "2025-09-09",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "future-agi/future-agi",
+          "url": "https://github.com/future-agi/future-agi",
+          "deepwiki": "https://deepwiki.com/future-agi/future-agi",
+          "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+          "stars": 2324,
+          "language": "Python",
+          "topics": [
+            "agent-evaluation",
+            "ai-agents",
+            "ai-evals",
+            "ai-gateway",
+            "ai-observability"
+          ],
+          "created_at": "2026-04-23",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "APIParkLab/APIPark",
+          "url": "https://github.com/APIParkLab/APIPark",
+          "deepwiki": "https://deepwiki.com/APIParkLab/APIPark",
+          "description": "Cloud native, ultra-high performance AI&API gateway, LLM API management, distribution system, open platform, supporting all AI APIs.🦄云原生、超高性能 AI&API网关，LLM API 管理、分发系统、开放平台，支持所有AI API，不限于OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 请求和返回，API申请与审批，调用统计、负载均衡、多模型灾备。一键部署，开箱即用。",
+          "stars": 1826,
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-gateway",
+            "api",
+            "api-gateway",
+            "api-platform"
+          ],
+          "created_at": "2024-08-12",
+          "pushed_at": "2026-10-27"
+        },
+        {
+          "repo": "aklivity/zilla",
+          "url": "https://github.com/aklivity/zilla",
+          "deepwiki": "https://deepwiki.com/aklivity/zilla",
+          "description": "🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.",
+          "stars": 1670,
+          "language": "Java",
+          "topics": [
+            "api-gateway",
+            "asyncapi",
+            "event-driven-architecture",
+            "event-stream-proxy",
+            "event-streaming"
+          ],
+          "created_at": "2021-12-07",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "ASCIT31/Dark-Moon",
+          "url": "https://github.com/ASCIT31/Dark-Moon",
+          "deepwiki": "https://deepwiki.com/ASCIT31/Dark-Moon",
+          "description": "Open-source autonomous AI penetration testing. 50 specialist agents across web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM (OWASP LLM Top 10), with an evidence-checked attack-path graph. Runs on a local LLM behind a Privacy Gateway. Integrates with GitHub, GitLab, Jenkins, VS Code, JetBrains, n8n, Grafana & Splunk.",
+          "stars": 1489,
+          "language": "Python",
+          "topics": [
+            "active-directory",
+            "ai-penetration-testing",
+            "ai-red-team",
+            "ai-red-teaming",
+            "ai-security"
+          ],
+          "created_at": "2024-11-26",
+          "pushed_at": "2026-12-08"
+        },
+        {
+          "repo": "respanai/respan-gateway",
+          "url": "https://github.com/respanai/respan-gateway",
+          "deepwiki": "https://deepwiki.com/respanai/respan-gateway",
+          "description": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+          "stars": 1416,
+          "language": "Rust",
+          "topics": [
+            "ai-agents",
+            "ai-gateway",
+            "ai-proxy",
+            "anthropic",
+            "claude-code"
+          ],
+          "created_at": "2026-09-25",
+          "pushed_at": "2026-12-09"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "rising-engineering",
+      "label": "稳步爬坡 · 近期高星工程项目",
+      "description": "近 90 天新建且突破 1000+ Star 的工程项目，过滤一次性玩具",
+      "query": "created:>2026-09-11 stars:>=1000 NOT awesome in:name",
+      "items": [
+        {
+          "repo": "Ebony-Vinyl/dsh-our-free-model",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "deepwiki": "https://deepwiki.com/Ebony-Vinyl/dsh-our-free-model",
+          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+          "stars": 96681,
+          "language": "JavaScript",
+          "topics": [
+            "ai-agents",
+            "deepseek",
+            "deepseek-harness",
+            "developer-tools",
+            "dsh"
+          ],
+          "created_at": "2026-09-24",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "storytold/photocraft",
+          "url": "https://github.com/storytold/photocraft",
+          "deepwiki": "https://deepwiki.com/storytold/photocraft",
+          "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+          "stars": 83941,
+          "language": "Rust",
+          "topics": [
+            "art",
+            "image-editing",
+            "image-editing-software",
+            "image-editor",
+            "images"
+          ],
+          "created_at": "2026-09-30",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "Gathin23/cleanyourtv",
+          "url": "https://github.com/Gathin23/cleanyourtv",
+          "deepwiki": "https://deepwiki.com/Gathin23/cleanyourtv",
+          "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+          "stars": 64157,
+          "language": "Python",
+          "topics": [
+            "adb",
+            "adblock",
+            "android-tv",
+            "android-tv-launcher",
+            "apple-tv"
+          ],
+          "created_at": "2026-10-17",
+          "pushed_at": "2026-12-08"
+        },
+        {
+          "repo": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "deepwiki": "https://deepwiki.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "stars": 59379,
+          "language": "C++",
+          "topics": [],
+          "created_at": "2026-09-24",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "deepwiki": "https://deepwiki.com/storytold/craft-anything",
+          "description": "Craft Anything: understand how any software works, and craft your own.",
+          "stars": 51241,
+          "language": "Rust",
+          "topics": [],
+          "created_at": "2026-10-31",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "yetone/magpie",
+          "url": "https://github.com/yetone/magpie",
+          "deepwiki": "https://deepwiki.com/yetone/magpie",
+          "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "stars": 47477,
+          "language": "Go",
+          "topics": [
+            "ai-agents",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "codex"
+          ],
+          "created_at": "2026-09-23",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "deepwiki": "https://deepwiki.com/ccch1mneyyy/dsh-Go",
+          "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "stars": 43023,
+          "language": "Dart",
+          "topics": [
+            "ai-agent",
+            "android",
+            "android-app",
+            "coding-agent",
+            "deepseek"
+          ],
+          "created_at": "2026-10-25",
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "repo": "NandhaKishorM/laya",
+          "url": "https://github.com/NandhaKishorM/laya",
+          "deepwiki": "https://deepwiki.com/NandhaKishorM/laya",
+          "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+          "stars": 36282,
+          "language": "Python",
+          "topics": [
+            "calibration",
+            "classification",
+            "decision-model",
+            "huggingface",
+            "jev"
+          ],
+          "created_at": "2026-09-18",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "deepwiki": "https://deepwiki.com/BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "stars": 36027,
+          "language": "Go",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "artex",
+            "autonomous-agents",
+            "bug-bounty"
+          ],
+          "created_at": "2026-10-08",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "KnifeLemon/Filee",
+          "url": "https://github.com/KnifeLemon/Filee",
+          "deepwiki": "https://deepwiki.com/KnifeLemon/Filee",
+          "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+          "stars": 35261,
+          "language": "C#",
+          "topics": [
+            "audio-converter",
+            "avalonia",
+            "batch-conversion",
+            "converter",
+            "csharp"
+          ],
+          "created_at": "2026-09-29",
+          "pushed_at": "2026-12-09"
+        },
+        {
+          "repo": "wheresryan22/anatomy",
+          "url": "https://github.com/wheresryan22/anatomy",
+          "deepwiki": "https://deepwiki.com/wheresryan22/anatomy",
+          "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+          "stars": 31052,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skill",
+            "open-source",
+            "svg",
+            "vizualization"
+          ],
+          "created_at": "2026-10-08",
+          "pushed_at": "2026-10-18"
+        },
+        {
+          "repo": "heydamir/unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "deepwiki": "https://deepwiki.com/heydamir/unslop",
+          "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+          "stars": 28474,
+          "language": "JavaScript",
+          "topics": [],
+          "created_at": "2026-10-29",
+          "pushed_at": "2026-12-04"
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "releases": [
+    {
+      "repo": "langfuse/langfuse",
+      "category": "评测与观测",
+      "url": "https://github.com/langfuse/langfuse",
+      "deepwiki": "https://deepwiki.com/langfuse/langfuse",
+      "stars": 38456,
+      "language": "TypeScript",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "tag": "v4.96.0",
+      "release_name": "v4.96.0",
+      "release_url": "https://github.com/langfuse/langfuse/releases/tag/v4.96.0",
+      "published": "2026-12-10",
+      "notes": "What's Changed feat(events-dispatch): make trace transcript max characters configurable by @LysanderKie in https://github.com/langfuse/langfuse/pull/21773 fix(topics): raise cluster naming output token limit to 4096 by…",
+      "error": ""
+    },
+    {
+      "repo": "google/gvisor",
+      "category": "沙箱与执行",
+      "url": "https://github.com/google/gvisor",
+      "deepwiki": "https://deepwiki.com/google/gvisor",
+      "stars": 20279,
+      "language": "Go",
+      "description": "Application Kernel for Containers",
+      "tag": "release-20261207.2",
+      "release_name": "gVisor 20261207.2",
+      "release_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261207.2",
+      "published": "2026-12-09",
+      "notes": "gVisor release 20261207.2 Binaries are also available from the apt repository and the release bucket; see Installation (https://gvisor.dev/docs/user_guide/install/). Changes since release-20261207.1 text seccomp: Genera…",
+      "error": ""
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "category": "API 管理",
+      "url": "https://github.com/BerriAI/litellm",
+      "deepwiki": "https://deepwiki.com/BerriAI/litellm",
+      "stars": 64888,
+      "language": "Python",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "tag": "v1.113.1",
+      "release_name": "v1.113.1",
+      "release_url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.1",
+      "published": "2026-12-09",
+      "notes": "Verify this release bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubuserconte…",
+      "error": ""
+    },
+    {
+      "repo": "temporalio/temporal",
+      "category": "编排与存储",
+      "url": "https://github.com/temporalio/temporal",
+      "deepwiki": "https://deepwiki.com/temporalio/temporal",
+      "stars": 24994,
+      "language": "Go",
+      "description": "Temporal service",
+      "tag": "v1.32.3",
+      "release_name": "v1.32.3",
+      "release_url": "https://github.com/temporalio/temporal/releases/tag/v1.32.3",
+      "published": "2026-12-07",
+      "notes": "What's Changed Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078 Backport 13144 to release/v1.32.x by @long-nt-tran in https://github.com/tempora…",
+      "error": ""
+    },
+    {
+      "repo": "astral-sh/uv",
+      "category": "代码工具",
+      "url": "https://github.com/astral-sh/uv",
+      "deepwiki": "https://deepwiki.com/astral-sh/uv",
+      "stars": 93156,
+      "language": "Rust",
+      "description": "An extremely fast Python package and project manager, written in Rust.",
+      "tag": "0.13.13",
+      "release_name": "0.13.13",
+      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+      "published": "2026-12-04",
+      "notes": "Release Notes Released on 2026-12-04. Enhancements - Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv 23504 (https://github.com/astral-sh/uv/pull/23504)) - Accept wasm32-pyemscripten_2025_0 as an alias fo…",
+      "error": ""
+    },
+    {
+      "repo": "e2b-dev/e2b",
+      "category": "沙箱与执行",
+      "url": "https://github.com/e2b-dev/e2b",
+      "deepwiki": "https://deepwiki.com/e2b-dev/e2b",
+      "stars": 15195,
+      "language": "Python",
+      "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+      "tag": "@e2b/code-interpreter-python@2.11.14",
+      "release_name": "@e2b/code-interpreter-python@2.11.14",
+      "release_url": "https://github.com/e2b-dev/E2B/releases/tag/%40e2b/code-interpreter-python%402.11.14",
+      "published": "2026-11-30",
+      "notes": "Patch Changes - Updated dependencies 098e725 - @e2b/python-sdk@2.67.1",
+      "error": ""
+    },
+    {
+      "repo": "QuantumNous/new-api",
+      "category": "API 管理",
+      "url": "https://github.com/QuantumNous/new-api",
+      "deepwiki": "https://deepwiki.com/QuantumNous/new-api",
+      "stars": 53294,
+      "language": "Go",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "tag": "v1.0.0-rc.52",
+      "release_name": "v1.0.0-rc.52",
+      "release_url": "https://github.com/QuantumNous/new-api/releases/tag/v1.0.0-rc.52",
+      "published": "2026-11-27",
+      "notes": "中文 插件 ：请求处理插件可以声明适用的模型和渠道类型，管理员确认一次后自动覆盖新增的渠道和模型（ 8335、 8341）。提供商插件的路由可以按渠道单独开关（ 8482）。插件市场支持一键更新全部已安装插件（ 8413）。放宽了插件响应和 JSON 克隆的大小限制。 模型广场 ：新增「推荐」「请求最多」「Token 最多」排序，默认按推荐；模型管理里可设置手动顺序或按近 1/7/30 天用量排序。 转发 ：高级自定义渠道和提供商插件…",
+      "error": ""
+    },
+    {
+      "repo": "BurntSushi/ripgrep",
+      "category": "代码工具",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "deepwiki": "https://deepwiki.com/BurntSushi/ripgrep",
+      "stars": 71036,
+      "language": "Rust",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "tag": "16.0.0",
+      "release_name": "16.0.0",
+      "release_url": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0",
+      "published": "2026-11-22",
+      "notes": "Sponsorship is appreciated! (https://github.com/sponsors/BurntSushi/) In case you haven't heard of it before, ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern. B…",
+      "error": ""
+    },
+    {
+      "repo": "duckdb/duckdb",
+      "category": "编排与存储",
+      "url": "https://github.com/duckdb/duckdb",
+      "deepwiki": "https://deepwiki.com/duckdb/duckdb",
+      "stars": 43933,
+      "language": "C++",
+      "description": "DuckDB is a high-performance analytical database system",
+      "tag": "v2.0.1",
+      "release_name": "DuckDB v2.0.1 Bugfix Release",
+      "release_url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
+      "published": "2026-11-20",
+      "notes": "This is a bug fix release for various issues discovered after we released v2.0.0. Please also refer to the announcement blog post: https://duckdb.org/2026/11/20/announcing-duckdb-201.html What's Changed Merge Rust exten…",
+      "error": ""
+    },
+    {
+      "repo": "ast-grep/ast-grep",
+      "category": "代码工具",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "deepwiki": "https://deepwiki.com/ast-grep/ast-grep",
+      "stars": 17093,
+      "language": "Rust",
+      "description": "⚡A CLI tool for code structural search, lint and rewriting. Written in Rust",
+      "tag": "0.51.3",
+      "release_name": "0.51.3",
+      "release_url": "https://github.com/ast-grep/ast-grep/releases/tag/0.51.3",
+      "published": "2026-11-16",
+      "notes": "- feat(cli): load built-in outline rules from project config 2978 (https://github.com/ast-grep/ast-grep/pull/2978) - fix(cli): replace npm binaries atomically in postinstall 3083 (https://github.com/ast-grep/ast-grep/pu…",
+      "error": ""
+    },
+    {
+      "repo": "firecracker-microvm/firecracker",
+      "category": "沙箱与执行",
+      "url": "https://github.com/firecracker-microvm/firecracker",
+      "deepwiki": "https://deepwiki.com/firecracker-microvm/firecracker",
+      "stars": 38441,
+      "language": "Rust",
+      "description": "Secure and fast microVMs for serverless computing.",
+      "tag": "v1.18.0",
+      "release_name": "Firecracker v1.18.0",
+      "release_url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.18.0",
+      "published": "2026-11-09",
+      "notes": "Added - 6393 (https://github.com/firecracker-microvm/firecracker/pull/6393): Added support for Nitro Sandboxes. Firecracker can now launch and manage isolated VMs that the Nitro Hypervisor carves out of the parent EC2 i…",
+      "error": ""
+    },
+    {
+      "repo": "tree-sitter/tree-sitter",
+      "category": "代码工具",
+      "url": "https://github.com/tree-sitter/tree-sitter",
+      "deepwiki": "https://deepwiki.com/tree-sitter/tree-sitter",
+      "stars": 27796,
+      "language": "Rust",
+      "description": "An incremental parsing system for programming tools",
+      "tag": "v0.27.2",
+      "release_name": "v0.27.2",
+      "release_url": "https://github.com/tree-sitter/tree-sitter/releases/tag/v0.27.2",
+      "published": "2026-11-07",
+      "notes": "What's Changed fix(cli): detect corpus parse errors from the tree by @tree-sitter-ci-bot bot in https://github.com/tree-sitter/tree-sitter/pull/6030 fix(lib): only match the whole name ERROR in ts_language_symbol_for_na…",
+      "error": ""
+    },
+    {
+      "repo": "caddyserver/caddy",
+      "category": "API 管理",
+      "url": "https://github.com/caddyserver/caddy",
+      "deepwiki": "https://deepwiki.com/caddyserver/caddy",
+      "stars": 80172,
+      "language": "Go",
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+      "tag": "v2.11.9",
+      "release_name": "v2.11.9",
+      "release_url": "https://github.com/caddyserver/caddy/releases/tag/v2.11.9",
+      "published": "2026-11-05",
+      "notes": "This is a quick follow-up on top of 2.11.8, to fix a regression it introduced and a few more security issues, mostly in FastCGI. It contains only fixes backported from master, plus a couple of small additions. If you're…",
+      "error": ""
+    },
+    {
+      "repo": "envoyproxy/envoy",
+      "category": "API 管理",
+      "url": "https://github.com/envoyproxy/envoy",
+      "deepwiki": "https://deepwiki.com/envoyproxy/envoy",
+      "stars": 29367,
+      "language": "C++",
+      "description": "Cloud-native high-performance edge/middle/service proxy",
+      "tag": "v1.40.2",
+      "release_name": "v1.40.2",
+      "release_url": "https://github.com/envoyproxy/envoy/releases/tag/v1.40.2",
+      "published": "2026-10-27",
+      "notes": "Summary of changes : Upstream security fixes: - eMudhra intermediate CA compromise (https://emudhra.we-have-a-problem.com/): release: updated the distroless docker image base to pick up the patched ca-certificates packa…",
+      "error": ""
+    },
+    {
+      "repo": "containers/bubblewrap",
+      "category": "沙箱与执行",
+      "url": "https://github.com/containers/bubblewrap",
+      "deepwiki": "https://deepwiki.com/containers/bubblewrap",
+      "stars": 9807,
+      "language": "C",
+      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
+      "tag": "v0.13.1",
+      "release_name": "0.13.1",
+      "release_url": "https://github.com/containers/bubblewrap/releases/tag/v0.13.1",
+      "published": "2026-10-14",
+      "notes": "Enhancements: bwrap now accepts multiple --sync-fd arguments and will handle all of the fds. Bug fixes: O_PATH is used when opening parent directories in the new root, fixing an error when read permission is missing. (…",
+      "error": ""
+    },
+    {
+      "repo": "daytonaio/daytona",
+      "category": "沙箱与执行",
+      "url": "https://github.com/daytonaio/daytona",
+      "deepwiki": "https://deepwiki.com/daytonaio/daytona",
+      "stars": 71167,
+      "language": "",
+      "description": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code",
+      "tag": "v0.190.0",
+      "release_name": "v0.190.0",
+      "release_url": "https://github.com/daytonaio/daytona/releases/tag/v0.190.0",
+      "published": "2026-06-23",
+      "notes": "0.190.0 (2026-06-23) 🚀 Features - Pi extension and docs guide ( 4938 (https://github.com/daytonaio/daytona/pull/4938)) - api,runner,sdk,cli: add pause action ( 4714 (https://github.com/daytonaio/daytona/pull/4714)) - ap…",
+      "error": ""
+    }
+  ],
+  "digests": [
+    {
+      "id": "hellogithub",
+      "label": "HelloGitHub",
+      "badge": "",
+      "description": "",
+      "source_url": "https://hellogithub.com/rss",
+      "items": [
+        {
+          "title": "HelloGitHub 第 128 期",
+          "url": "https://hellogithub.com/periodical/volume/128",
+          "summary": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (5)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (4)，Skills (6)，Swift 项目 (3)，人工智能 (3)，其它 (6)",
+          "published": "2026-11-27",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 127 期",
+          "url": "https://hellogithub.com/periodical/volume/127",
+          "summary": "本期共有 42 个项目，包含 C 项目 (3)，C# 项目 (1)，C++ 项目 (1)，Go 项目 (4)，JavaScript 项目 (5)，Kotlin 项目 (3)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (1)",
+          "published": "2026-10-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 126 期",
+          "url": "https://hellogithub.com/periodical/volume/126",
+          "summary": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (1)，Go 项目 (4)，JavaScript 项目 (5)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (4)，人工智能 (5)，其它 (4)",
+          "published": "2026-09-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 125 期",
+          "url": "https://hellogithub.com/periodical/volume/125",
+          "summary": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (4)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+          "published": "2026-08-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 124 期",
+          "url": "https://hellogithub.com/periodical/volume/124",
+          "summary": "本期共有 40 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (4)，Java 项目 (1)，JavaScript 项目 (5)，Python 项目 (5)，Rust 项目 (2)，Skills (3)，Swift 项目 (3)，人工智能 (5)，其它 (5)，开源书籍 (2)",
+          "published": "2026-07-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 123 期",
+          "url": "https://hellogithub.com/periodical/volume/123",
+          "summary": "本期共有 38 个项目，包含 C 项目 (2)，C# 项目 (1)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (4)",
+          "published": "2026-06-29",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 122 期",
+          "url": "https://hellogithub.com/periodical/volume/122",
+          "summary": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (3)，Skills (3)，Swift 项目 (3)，人工智能 (5)，其它 (5)",
+          "published": "2026-05-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 121 期",
+          "url": "https://hellogithub.com/periodical/volume/121",
+          "summary": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (3)，Rust 项目 (4)，Skills (4)，Swift 项目 (3)，人工智能 (5)，其它 (5)，开源书籍 (2)",
+          "published": "2026-04-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 120 期",
+          "url": "https://hellogithub.com/periodical/volume/120",
+          "summary": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (4)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (4)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+          "published": "2026-03-27",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "HelloGitHub 第 119 期",
+          "url": "https://hellogithub.com/periodical/volume/119",
+          "summary": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (3)，人工智能 (6)，其它 (5)",
+          "published": "2026-02-28",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "ruanyifeng",
+      "label": "阮一峰科技爱好者周刊",
+      "badge": "",
+      "description": "",
+      "source_url": "https://www.ruanyifeng.com/blog/atom.xml",
+      "items": [
+        {
+          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+          "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+          "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+          "published": "2026-12-04",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+          "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+          "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+          "published": "2026-11-27",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+          "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+          "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+          "published": "2026-11-20",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": "simonwillison",
+      "label": "Simon Willison (AI 工具与工程)",
+      "badge": "",
+      "description": "",
+      "source_url": "https://simonwillison.net/atom/everything/",
+      "items": [
+        {
+          "title": "Quoting Claude Model 4",
+          "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+          "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gabe…",
+          "published": "2026-12-10",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "PSF Fundraiser campaign for 2026",
+          "url": "https://simonwillison.net/2026/Dec/10/donate/",
+          "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi…",
+          "published": "2026-12-10",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that…",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a worki…",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "datasette/datasette-llama-server-mac",
+          "deepwiki": "https://deepwiki.com/datasette/datasette-llama-server-mac"
+        },
+        {
+          "title": "datasette-llama-server 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat Java…",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "datasette/datasette-llama-server",
+          "deepwiki": "https://deepwiki.com/datasette/datasette-llama-server"
+        },
+        {
+          "title": "datasette 1.0a48",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+          "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much i…",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "simonw/datasette",
+          "deepwiki": "https://deepwiki.com/simonw/datasette"
+        },
+        {
+          "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+          "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Pers…",
+          "published": "2026-12-09",
+          "comments_url": "",
+          "repo": "bluesky-social/proposals",
+          "deepwiki": "https://deepwiki.com/bluesky-social/proposals"
+        },
+        {
+          "title": "The Datasette JSON API (Datasette Advent Day 8)",
+          "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+          "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key…",
+          "published": "2026-12-08",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Earshot: speech to text that stays on your device",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run…",
+          "published": "2026-12-08",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        },
+        {
+          "title": "Quoting Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+          "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and…",
+          "published": "2026-12-08",
+          "comments_url": "",
+          "repo": "",
+          "deepwiki": ""
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "classics": [
+    {
+      "group": "代码感知、检索与编辑（Agent 的眼睛与手）",
+      "items": [
+        {
+          "repo": "BurntSushi/ripgrep",
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "deepwiki": "https://deepwiki.com/BurntSushi/ripgrep",
+          "why": "几乎所有 Coding Agent 默认的代码搜索底座，理解高性能文本检索与目录遍历的巅峰工程。",
+          "focus": "SIMD/DFA 正则加速、并行文件遍历与 .gitignore 规则引擎。",
+          "stars": 71036,
+          "language": "Rust"
+        },
+        {
+          "repo": "tree-sitter/tree-sitter",
+          "url": "https://github.com/tree-sitter/tree-sitter",
+          "deepwiki": "https://deepwiki.com/tree-sitter/tree-sitter",
+          "why": "跨语言增量语法树解析工业标准，做代码分块、符号提取和结构化上下文离不开它。",
+          "focus": "增量解析算法、容错语法树（代码写一半也能解析）与 Query 语言。",
+          "stars": 27796,
+          "language": "Rust"
+        },
+        {
+          "repo": "ast-grep/ast-grep",
+          "url": "https://github.com/ast-grep/ast-grep",
+          "deepwiki": "https://deepwiki.com/ast-grep/ast-grep",
+          "why": "基于 AST 的结构化代码搜索与批量重写，比正则安全得多的代码修改范式。",
+          "focus": "模式匹配规则如何映射到 Tree-sitter 节点与重写引擎。",
+          "stars": 17093,
+          "language": "Rust"
+        },
+        {
+          "repo": "sharkdp/fd",
+          "url": "https://github.com/sharkdp/fd",
+          "deepwiki": "https://deepwiki.com/sharkdp/fd",
+          "why": "现代快速文件发现工具，学习开发者 CLI 的 ergonomics 与高并发目录扫描。",
+          "focus": "并发 walker、过滤条件组合与终端交互体验设计。",
+          "stars": 45490,
+          "language": "Rust"
+        },
+        {
+          "repo": "junegunn/fzf",
+          "url": "https://github.com/junegunn/fzf",
+          "deepwiki": "https://deepwiki.com/junegunn/fzf",
+          "why": "Unix 管道与模糊匹配交互的典范，做 CLI/TUI 工具时的灵感宝库。",
+          "focus": "Smith-Waterman 变体模糊打分算法与低延迟异步流渲染。",
+          "stars": 85002,
+          "language": "Go"
+        }
+      ]
+    },
+    {
+      "group": "沙箱、微虚拟机与隔离（Agent 执行 / 蒸馏底座）",
+      "items": [
+        {
+          "repo": "firecracker-microvm/firecracker",
+          "url": "https://github.com/firecracker-microvm/firecracker",
+          "deepwiki": "https://deepwiki.com/firecracker-microvm/firecracker",
+          "why": "AWS 开源 MicroVM，毫秒级冷启动 + 强虚拟化隔离，是构建安全沙箱池的黄金参考。",
+          "focus": "极简设备模型（VirtIO）、快照恢复（Snapshot/Restore）与内存开销控制。",
+          "stars": 38441,
+          "language": "Rust"
+        },
+        {
+          "repo": "containers/bubblewrap",
+          "url": "https://github.com/containers/bubblewrap",
+          "deepwiki": "https://deepwiki.com/containers/bubblewrap",
+          "why": "无特权轻量级 Linux Namespace 沙箱，本地高频跑命令或 Agent 沙箱必读。",
+          "focus": "User/Mount/PID Namespace 组合、最小权限挂载与无守护进程设计。",
+          "stars": 9807,
+          "language": "C"
+        },
+        {
+          "repo": "google/gvisor",
+          "url": "https://github.com/google/gvisor",
+          "deepwiki": "https://deepwiki.com/google/gvisor",
+          "why": "用户态内核拦截系统调用，在容器易用性与内核攻击面隔离之间找到极佳平衡。",
+          "focus": "Sentry 用户态内核如何接管 Linux syscall 及对 IO 性能的取舍。",
+          "stars": 20279,
+          "language": "Go"
+        },
+        {
+          "repo": "google/nsjail",
+          "url": "https://github.com/google/nsjail",
+          "deepwiki": "https://deepwiki.com/google/nsjail",
+          "why": "轻量单进程隔离工具（cgroup + seccomp + namespace），适合高并发单任务评测/蒸馏沙箱。",
+          "focus": "精细化资源限额、seccomp 规则与进程生命周期回收。",
+          "stars": 4230,
+          "language": "C++"
+        },
+        {
+          "repo": "e2b-dev/e2b",
+          "url": "https://github.com/e2b-dev/e2b",
+          "deepwiki": "https://deepwiki.com/e2b-dev/e2b",
+          "why": "AI Agent 云端代码执行沙箱的代表性实现，理解沙箱编排与 SDK 抽象的优秀样板。",
+          "focus": "沙箱模板构建、生命周期管理、文件系统与命令执行协议。",
+          "stars": 15195,
+          "language": "Python"
+        },
+        {
+          "repo": "daytonaio/daytona",
+          "url": "https://github.com/daytonaio/daytona",
+          "deepwiki": "https://deepwiki.com/daytonaio/daytona",
+          "why": "面向 AI 代码执行的安全弹性工作区平台，观察多租户开发环境调度思路。",
+          "focus": "极速创建/休眠工作区与 API 抽象设计。",
+          "stars": 71167,
+          "language": ""
+        }
+      ]
+    },
+    {
+      "group": "API 网关、路由与代理（模型管理与调度）",
+      "items": [
+        {
+          "repo": "BerriAI/litellm",
+          "url": "https://github.com/BerriAI/litellm",
+          "deepwiki": "https://deepwiki.com/BerriAI/litellm",
+          "why": "多模型统一 API 网关与代理，做模型路由、Fallback、限流与成本追踪的实战参考。",
+          "focus": "统一协议适配层、多 Key 负载均衡、预算控制与流式响应透传。",
+          "stars": 64888,
+          "language": "Python"
+        },
+        {
+          "repo": "QuantumNous/new-api",
+          "url": "https://github.com/QuantumNous/new-api",
+          "deepwiki": "https://deepwiki.com/QuantumNous/new-api",
+          "why": "主流开源大模型 API 分发与聚合管理系统，贴近真实生产环境的渠道管理需求。",
+          "focus": "多渠道权重调度、Token 计费模型、令牌权限与高并发转发。",
+          "stars": 53294,
+          "language": "Go"
+        },
+        {
+          "repo": "caddyserver/caddy",
+          "url": "https://github.com/caddyserver/caddy",
+          "deepwiki": "https://deepwiki.com/caddyserver/caddy",
+          "why": "现代 Go 反向代理与 Web 服务器，模块化和零心智负担配置设计的教科书。",
+          "focus": "插件注册机制、热重载配置、中间件链与自动 TLS 治理。",
+          "stars": 80172,
+          "language": "Go"
+        },
+        {
+          "repo": "envoyproxy/envoy",
+          "url": "https://github.com/envoyproxy/envoy",
+          "deepwiki": "https://deepwiki.com/envoyproxy/envoy",
+          "why": "云原生 L7 代理范式，理解工业级熔断、重试、背压与可观测性的最佳去处。",
+          "focus": "Filter 过滤器架构、xDS 动态配置与连接池/限流实现。",
+          "stars": 29367,
+          "language": "C++"
+        },
+        {
+          "repo": "traefik/traefik",
+          "url": "https://github.com/traefik/traefik",
+          "deepwiki": "https://deepwiki.com/traefik/traefik",
+          "why": "面向动态基础设施的边缘路由器，适合学习路由规则引擎与动态服务发现。",
+          "focus": "Provider 抽象、动态路由树与中间件编排。",
+          "stars": 66079,
+          "language": "Go"
+        }
+      ]
+    },
+    {
+      "group": "状态存储、队列与长程编排（Durable Execution）",
+      "items": [
+        {
+          "repo": "temporalio/temporal",
+          "url": "https://github.com/temporalio/temporal",
+          "deepwiki": "https://deepwiki.com/temporalio/temporal",
+          "why": "持久化工作流引擎，长耗时 Agent 任务和大规模蒸馏流水线做断点续传的终极范式。",
+          "focus": "Event Sourcing 状态回放、Activity 重试与确定性工作流思想。",
+          "stars": 24994,
+          "language": "Go"
+        },
+        {
+          "repo": "duckdb/duckdb",
+          "url": "https://github.com/duckdb/duckdb",
+          "deepwiki": "https://deepwiki.com/duckdb/duckdb",
+          "why": "嵌入式列式分析数据库，单机秒级分析百万条 Agent 轨迹与评测 Parquet 日志。",
+          "focus": "向量化执行引擎、零拷贝读取 Parquet/S3 与嵌入式集成设计。",
+          "stars": 43933,
+          "language": "C++"
+        },
+        {
+          "repo": "nats-io/nats-server",
+          "url": "https://github.com/nats-io/nats-server",
+          "deepwiki": "https://deepwiki.com/nats-io/nats-server",
+          "why": "极简高性能分布式消息系统，搭建多 Agent / 沙箱 Worker 调度总线的轻量利器。",
+          "focus": "Subject 路由协议、JetStream 持久化流与极低运维复杂度。",
+          "stars": 21410,
+          "language": "Go"
+        },
+        {
+          "repo": "etcd-io/etcd",
+          "url": "https://github.com/etcd-io/etcd",
+          "deepwiki": "https://deepwiki.com/etcd-io/etcd",
+          "why": "分布式键值存储与配置协调经典，理解集群选主、租约与 Watch 机制。",
+          "focus": "Raft 状态机、MVCC 版本控制与 Lease 租约保活。",
+          "stars": 52705,
+          "language": "Go"
+        },
+        {
+          "repo": "sqlite/sqlite",
+          "url": "https://github.com/sqlite/sqlite",
+          "deepwiki": "https://deepwiki.com/sqlite/sqlite",
+          "why": "单文件数据库巅峰，适合给本地 Agent 做状态记忆、元数据索引（重点读其设计文档）。",
+          "focus": "WAL 并发模型、B-Tree 存储布局与极致的测试工程哲学。",
+          "stars": 11351,
+          "language": "C"
+        }
+      ]
+    },
+    {
+      "group": "可观测性、评测与工程效率底座",
+      "items": [
+        {
+          "repo": "langfuse/langfuse",
+          "url": "https://github.com/langfuse/langfuse",
+          "deepwiki": "https://deepwiki.com/langfuse/langfuse",
+          "why": "开源 LLM 可观测性与评测平台，看清 Trace、Dataset、Evaluation 如何闭环。",
+          "focus": "异步 Trace 采集管线、嵌套 Span 数据模型与评测集管理。",
+          "stars": 38456,
+          "language": "TypeScript"
+        },
+        {
+          "repo": "open-telemetry/opentelemetry-collector",
+          "url": "https://github.com/open-telemetry/opentelemetry-collector",
+          "deepwiki": "https://deepwiki.com/open-telemetry/opentelemetry-collector",
+          "why": "可观测性采集管道标准，学习 Receiver -> Processor -> Exporter 可插拔管线架构。",
+          "focus": "批处理、背压控制、内存限制器与扩展接口设计。",
+          "stars": 7859,
+          "language": "Go"
+        },
+        {
+          "repo": "astral-sh/uv",
+          "url": "https://github.com/astral-sh/uv",
+          "deepwiki": "https://deepwiki.com/astral-sh/uv",
+          "why": "用 Rust 重塑 Python 生态的标杆，学习现代工具链的性能优化与缓存设计。",
+          "focus": "PubGrub 依赖解析、全局硬链接缓存与并行下载解压管线。",
+          "stars": 93156,
+          "language": "Rust"
+        },
+        {
+          "repo": "tmux/tmux",
+          "url": "https://github.com/tmux/tmux",
+          "deepwiki": "https://deepwiki.com/tmux/tmux",
+          "why": "终端复用器，理解 Agent 操控交互式 PTY 会话、窗口状态与输出捕获的底层机制。",
+          "focus": "Client/Server 架构、PTY 管理与终端状态机。",
+          "stars": 50957,
+          "language": "C"
+        },
+        {
+          "repo": "jqlang/jq",
+          "url": "https://github.com/jqlang/jq",
+          "deepwiki": "https://deepwiki.com/jqlang/jq",
+          "why": "结构化 JSON 流式查询与转换工具，设计轻量 DSL 和数据过滤管线的绝佳参考。",
+          "focus": "字节码虚拟机执行模型与流式过滤器组合语法。",
+          "stars": 36712,
+          "language": "C"
+        }
+      ]
+    }
+  ]
+}
